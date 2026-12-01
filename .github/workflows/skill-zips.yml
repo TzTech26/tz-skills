@@ -4,7 +4,7 @@ name: Skill zips
 on:
   push:
     branches: [main]
-    paths: ['skills/**']
+    paths: ['skills/**', '.claude-plugin/**', '.github/workflows/skill-zips.yml']
   workflow_dispatch:
 
 permissions:
@@ -20,10 +20,13 @@ jobs:
           mkdir dist
           cd skills
           for d in */; do n="${d%/}"; zip -qr "../dist/$n.zip" "$n"; done
-      - name: Upload to the latest release
+      - name: Recreate the latest release at this commit
         env:
           GH_TOKEN: ${{ github.token }}
+        # Recreated (not just re-uploaded) so its date, tag and notes match this push.
         run: |
-          gh release view latest >/dev/null 2>&1 || gh release create latest --title "Latest skills" \
-            --notes "One zip per skill, rebuilt on every push. Upload at claude.ai: Settings > Capabilities > Skills."
-          gh release upload latest dist/*.zip --clobber
+          version=$(jq -r .version .claude-plugin/plugin.json)
+          skills=$(cd skills && ls -d */ | tr -d / | sed 's/^/- /')
+          gh release delete latest --yes --cleanup-tag || true
+          gh release create latest dist/*.zip --target "$GITHUB_SHA" --title "Latest skills ($version)" \
+            --notes "$(printf 'Plugin version %s, commit %s.\n\nOne zip per skill. Upload at claude.ai: Settings > Capabilities > Skills.\n\n%s\n' "$version" "${GITHUB_SHA::7}" "$skills")"
