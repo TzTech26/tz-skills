@@ -15,10 +15,18 @@ Claude Code on the web does not install plugins, so there it is account skills.
 |---|---|---|
 | `site-design` | `/tz:site-design` | Designs and builds a small-business website, from an existing site or from nothing. Self-contained: research, plan, build, test, report. |
 | `tzsites-integration` | `/tz:tzsites-integration` | Puts a site into the TZ Sites format in TzTech26/Redesgin: fields, content snapshot, live editor markers, SEO template, Cloudflare preview. Integration only; it calls `site-design` for the design. |
+| `3d-building` | `/tz:3d-building` | Engine-neutral rules for building 3D scenes from code without seeing them: position math, no overlaps or z-fighting, structure, looks, and a build-measure-screenshot-fix loop. Engine notes for Roblox, Three.js, Godot, Blender. |
+| `roblox-game` | `/tz:roblox-game` | Roblox game making: Luau, architecture, security, DataStores and purchases, performance, UI for PC/mobile/console, game design, all Roblox building, a Luau overlap and z-fighting checker, and Roblox Studio MCP (including connecting it to Claude Code). |
+| `roblox-build-loop` | `/tz:roblox-build-loop` | Builds a Roblox game in versions: plan, architecture, systems, world, verify, playtest, security review, fix, repeat until the version checklist passes. Uses `roblox-game`. |
 
 `site-design` needs Node 18+ and Playwright (Chromium and WebKit) and nothing else: no other skill or plugin. Its
 folder holds the skill, short reference files it reads per phase (`reference/`), ready components
 (`patterns/`) and two check scripts (`checks/`, each with `--self-test`).
+
+The three game skills are layered (`roblox-build-loop` uses `roblox-game`, which uses `3d-building`) but each
+works alone. `roblox-game` and `roblox-build-loop` need Roblox Studio with its built-in MCP server turned on
+(Assistant > Manage MCP Servers); `roblox-game` can add the server to Claude Code for you. Their sources and
+licenses are in `SOURCES.md`.
 
 `tzsites-integration` needs a checkout of TzTech26/Redesgin (its scripts and templates), `gh`, and for previews a
 Cloudflare account whose `workers.dev` subdomain is `tzsites`.
