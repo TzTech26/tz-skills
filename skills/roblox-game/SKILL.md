@@ -22,6 +22,7 @@ was checked against create.roblox.com on 2026-12-01; `references/deprecated.md` 
 | `scripts/BuildKit.luau` | Paste at the top of every building `execute_luau` call |
 | `scripts/OverlapCheck.luau` | Run after every build phase; must report zero overlaps and zero coplanar |
 
+For how screens look, the `ui-design` skill (same plugin) has the game-UI style rules and a GUI scanner.
 For geometry, the engine-neutral `3d-building` skill (same plugin) has the full placement, looks and verify
 rules; `references/building.md` repeats the core of them so this skill also works alone. For a whole game from
 plan to playtest, use the `roblox-build-loop` skill, which runs on top of this one.

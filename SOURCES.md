@@ -20,6 +20,23 @@ license were used for general ideas and facts only, never for text or code.
 | [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | MIT | Recommended for install (not used as a source) |
 | [three.js docs](https://threejs.org/docs), [Godot docs](https://docs.godotengine.org), [Blender Python API](https://docs.blender.org/api/current/) | MIT / CC-BY-3.0 / CC-BY-SA | Engine notes in `3d-building/references/engines.md` |
 
+## Sources for ui-design
+
+Read 2026-12-06; everything paraphrased, no code or text copied.
+
+| Source | License | Used for |
+|---|---|---|
+| [Adrian Krebs, "design-slop"](https://www.adriankrebs.ch/blog/design-slop/) | blog post | The measured tells and how common they are |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Apache-2.0 | Anti-pattern list and the idea of a deterministic detector |
+| [heydamir/unslop](https://github.com/heydamir/unslop) (Damir Sokolovsky) | CC BY 4.0 | "Decoration on content, not chrome"; radius, spacing and motion ranges |
+| [github/awesome-copilot anti-ui-slop](https://github.com/github/awesome-copilot) | MIT | Cross-check of the list |
+| [Pixelslop pattern catalog](https://www.npmjs.com/package/pixelslop) | not stated | Ideas only: which tells can be counted (thresholds rewritten) |
+| [Laith0003/ux-skill wiki](https://github.com/Laith0003/ux-skill/wiki/Anti-AI-slop-ban-list) | not stated | Ideas only |
+| [Anthropic frontend-design skill](https://github.com/anthropics/skills) | see its LICENSE.txt | Ideas only: plan tokens first, second-generation tells |
+| Kosta Canatselis "Spot the Slop", Daryna "The Anatomy of AI Slop" | articles | Why the defaults happen |
+| NN/g (visual hierarchy, animation duration, glassmorphism), WCAG 2.2, Butterick's Practical Typography, Refactoring UI (via published notes), Radix spacing, Material motion tokens, Okabe-Ito palette | public guidance | Fundamentals numbers |
+| Roblox Creator Hub (UI/UX design, appearance modifiers, Font, 9-slice, UI styling) and DevForum design threads; Celia Hodent's game UX work | docs, posts | Game UI and Roblox specifics |
+
 ## Excluded
 
 [coniieq/luau-guardrail](https://github.com/coniieq/luau-guardrail) was listed as a source but is not used or

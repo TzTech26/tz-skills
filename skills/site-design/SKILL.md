@@ -185,7 +185,9 @@ After each page, screenshot it at phone and laptop and look at it before startin
 ## Phase 4: Test
 
 Read `reference/testing.md` and do all of it: the automated tests, the two `checks/` scripts, then the screenshot
-review of every page, then an independent review. Fix what they find and rerun. Write
+review of every page, then an independent review. If the `ui-design` skill is installed, also run its
+`scripts/slop-scan.mjs` on `site/src` and go through its `references/slop.md` tells on the screenshots (optional;
+this skill works without it). Fix what they find and rerun. Write
 `test-report/TEST-RESULTS.md`: what ran, what passed, what could not run and why.
 
 ## Phase 5: Report
