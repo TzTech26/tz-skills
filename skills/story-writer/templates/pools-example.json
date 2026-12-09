@@ -1,0 +1,35 @@
+{
+  "_note": "Every idea must fit the characters' real abilities and personalities. Pools are a quality gate. Keep total rolled items to about eight per chapter.",
+  "beats": { "min": 5, "max": 8 },
+  "actors": ["the hero", "the companion", "the second companion", "the enemy", "the ground or weather"],
+  "beat_shapes": [
+    "standoff with talk: everyone stops for a breath and words are traded, then it breaks",
+    "trick: someone is not where or who they seem",
+    "chase: someone runs, someone follows",
+    "split: two separate fights far apart, cut between them",
+    "enemy combination: two or more enemies act together",
+    "rescue that is also an attack",
+    "turnaround: the side that was winning is suddenly losing",
+    "terrain change: the ground itself changes the fight"
+  ],
+  "pools": {
+    "approach": {
+      "title": "How the hunt starts",
+      "pick": 1,
+      "ideas": ["walk in openly", "slip in unseen", "bait them out to an open place", "they come to us", "ambush on the road", "catch them mid crime"]
+    },
+    "complication": {
+      "title": "What goes wrong",
+      "pick": 1,
+      "ideas": ["one of them gets away", "a witness sees too much", "a victim is already hurt and needs help first", "the target is not who they thought", "someone arrives who should not be there", "nothing goes wrong this time"]
+    },
+    "companion_moment": {
+      "title": "A companion's own want shows up",
+      "pick": 1,
+      "ideas": ["the companion wants to stop and see something", "the second companion disagrees with the plan and has a point", "a companion is curious about a person instead of hungry", "a companion protects someone nobody asked them to"]
+    }
+  },
+  "chances": {
+    "quiet_ending": { "title": "Chapter ends on a quiet moment instead of a hook", "percent": 25, "yes": "yes, but plant a question inside it", "no": "no, end on a question, decision, reveal or threat" }
+  }
+}

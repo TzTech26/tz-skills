@@ -1,0 +1,46 @@
+# [Story title or temp name]
+
+Updated: [date], after chapter [N]
+
+## Premise
+[Two or three sentences.]
+
+## World source
+- Guide files: [e.g. <world guide folder>: WritingRules.txt, Power.txt, Hero.txt, a creature spec file, Companion.txt]
+- This story overrides: [guide lines that do not apply here, and why]
+
+## Voice
+[POV, tense, narrator. Chapter length: 25 to 45 minutes, aim 35, about 10,000 words.]
+
+## How hurtable the hero is (set at kickoff, only for this story)
+[near-invincible / tough but can be badly hurt / can come close to death. Dies: no, unless stated.]
+
+## Tension sources for this story
+[Which of: people he cares about / the secret / problems power can't fix / companions' wants, and how.]
+
+## Live rules (one page max, 5 to 7 rules, each with its reason; the only rules the writer sees)
+1. [Rule]. Why: [purpose].
+2.
+
+## Characters
+For each character: who they are and what they want. Tag every trait [user], [guide] or [invented]. An [invented] trait never becomes a habit unless the user confirms it.
+
+### [Name]
+- Wants: [ ]
+- [Trait] [user]
+- [Trait] [invented]
+
+## Threads
+| Thread | Kind (mystery / group / relationship / want / promise) | Opened ch | Last real progress ch | Verdict this chapter (end / keep going / ask) | Notes |
+|---|---|---|---|---|---|
+
+Normal span for a group is 3 to 5 chapters. A mystery runs as long as it is genuinely hard to solve. Every chapter does real work on an open thread. Open the next question before the current one closes.
+
+## State at the end of the last chapter
+- Where everyone is:
+- What each main character knows (and how they learned it):
+- What's carried, hurt, owed, promised:
+- Open set-ups waiting for a payoff:
+
+## Chapter log (one short paragraph each)
+- Ch 1 [title]: [what happened, what changed]
