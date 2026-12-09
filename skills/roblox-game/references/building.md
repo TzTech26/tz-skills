@@ -13,6 +13,9 @@ is repeated here so this file stands alone; everything else is Roblox-specific.
   is fine. No interpenetration. Cutters overshoot by at least 0.05.
 - One part helper (`scripts/BuildKit.luau`), named parts and groups, exemplar then clone, read back after
   every phase, `scripts/OverlapCheck.luau` after every phase, screenshots from at least four angles.
+- **Effort bar** (`3d-building` sections 5b and 6): a target written first, at least three passes (blockout,
+  detail, dressing), five written defects per screenshot, the rubric at 4+ in every row, a cold review by a
+  fresh subagent, and `scripts/BuildStats.luau` without warnings. A checker at zero is a blockout, not done.
 
 ## Scale
 
@@ -63,6 +66,35 @@ Draw calls follow **unique** meshes and materials, not part count: about 20,800 
 - **Collision for unions and meshes:** `CollisionFidelity` Default fills holes and doorways; use
   `PreciseConvexDecomposition` for walk-through openings, `Box` or `Hull` for decor. Often better: set the mesh
   `CanCollide = false` and add a few invisible box Parts as colliders, then walk every opening.
+
+## Meshes from Blender
+
+Use a mesh for curves, organic shapes, hero props and anything that would take 30+ parts
+(`3d-building/references/blender.md`, `3d-building/scripts/blender_prop.py`). Roblox facts (create.roblox.com,
+checked 2026-12-08):
+
+- **Limits:** 20,000 triangles per mesh (Studio decimates anything over it, badly); at most 2,048 studs per
+  axis; watertight, no zero-thickness faces. One UV set inside 0-1. Normal maps OpenGL (Y+), MikkTSpace.
+- **Materials:** one material per MeshPart, so a 3-material prop imports as 3 MeshParts under a Model. Keep
+  props at 1-3 materials. `SurfaceAppearance` (Color, Normal, Roughness, Metalness, Emissive mask) overrides
+  `TextureID`; maps up to 1024 for props (512 is usually enough).
+- **Formats:** the 3D Importer takes `.fbx`, `.gltf`, `.glb`, `.obj` (OBJ drops vertex colors). Open Cloud
+  asset upload takes `.fbx`, `.gltf`, `.glb` (not `.obj`), up to 20 MB.
+- **Scale:** author at 1 Blender unit = 1 stud with unit system None and export `.glb`. Guides disagree about
+  importer scale (the official Blender page, the export-settings page and Studio's own import skill each say
+  something different), so after inserting, measure `GetExtentsSize()` against the build sheet and `ScaleTo`
+  once if it is off.
+- **Importing without the UI:** Studio's MCP has an `rbx-import-asset` skill (load it with
+  `get_roblox_skill`): upload through Open Cloud, poll the operation, `insert_asset`, then verify. Uploads are
+  permanent and public assets go through moderation, so ask the user before the first upload and never
+  re-upload to dodge a pending review. Imported models arrive unanchored, at an arbitrary position and often
+  with default grey color; anchor, `PivotTo`, and re-apply colors (glTF colors are linear; convert to sRGB).
+- **After import:** `RenderFidelity = Automatic` (Precise only for the one hero object), `CollisionFidelity`
+  `Box` or `Hull` for decor or `CanCollide = false` plus invisible box colliders, `CastShadow` off for small
+  props. Upload one mesh and clone it: identical meshes instance into one draw call, a whole map imported at
+  once can give copies separate IDs.
+- `EditableMesh` plus `AssetService:CreateMeshPartAsync` makes meshes with no upload, but they are capped and
+  reportedly do not replicate; not for scenery.
 
 ## Materials
 
@@ -150,6 +182,10 @@ so streaming loads only nearby ones.
   deliberate cases and say why in the build sheet).
 - `SELF_TEST = true` plants one overlap and one coplanar pair far above the scene, asserts both are caught and
   that a clean contact is not, then removes them. Run it once per session before trusting a zero.
+
+`scripts/BuildStats.luau` (read-only; set `ROOT_NAME`) reports plain faces (any block face of 64+ sq studs with
+nothing on or in front of it), color and material counts, lights against neon parts, Precise meshes, and a
+missing Atmosphere. Run it with the screenshots each pass; clear every `WARN` or write why it stays.
 
 ## Lessons from test builds
 

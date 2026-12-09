@@ -37,6 +37,21 @@ Read 2026-12-06; everything paraphrased, no code or text copied.
 | NN/g (visual hierarchy, animation duration, glassmorphism), WCAG 2.2, Butterick's Practical Typography, Refactoring UI (via published notes), Radix spacing, Material motion tokens, Okabe-Ito palette | public guidance | Fundamentals numbers |
 | Roblox Creator Hub (UI/UX design, appearance modifiers, Font, 9-slice, UI styling) and DevForum design threads; Celia Hodent's game UX work | docs, posts | Game UI and Roblox specifics |
 
+## Sources for icons, thumbnails, Blender meshes and the effort bar (2.3.0)
+
+Read 2026-12-08; everything paraphrased, no code or text copied. Roblox docs decided where sources disagreed.
+
+| Source | License | Used for |
+|---|---|---|
+| Roblox Creator Hub: game icons, thumbnails, promotional thumbnails, badges, game passes, developer products, Open Cloud icons and thumbnails, 3D Importer, Blender, export requirements, mesh and texture specifications, meshes, collisions, performance, environmental-art curriculum, physics units | CC-BY-4.0 (docs source) | Every spec, limit and policy |
+| Roblox thumbnails API listing (served sizes) and DevForum staff posts (16:9 thumbnails on Home, Thumbnail Personalization, custom-thumbnail eligibility, low-quality content) | docs, posts | Display sizes, A/B testing, visibility rules |
+| Studio MCP `rbx-import-asset` skill (Roblox, read in Studio) | Roblox | Upload-then-insert flow and its caveats (scale, colors, permanence) |
+| RBXGFX top-games thumbnail study, RoWatcher icon and thumbnail articles, DevForum GFX and building guides | articles, posts | Community practice: one subject, emotion, contrast, text limits; build polish tips |
+| Apple HIG (app icons, Game Center), Google Play icon specs, Microsoft app icon design, Steam store asset rules | public guidance | Small-size icon craft, badge sets, no promo text |
+| Blender manual and release notes (4.0-5.2 API changes, via search excerpts; the 5.2 export calls were run here) | CC-BY-SA | `blender_prop.py`, `references/blender.md` |
+| [ahujasid/blender-mcp](https://github.com/ahujasid/blender-mcp) | GPL-3.0 (MIT up to 2.3.4) | Described only; not used or copied |
+| SceneCraft (arXiv 2403.01248), LL3M (2508.08228), BlenderGym (2504.01786), GPTEval3D (2401.04092) | papers | Render-critique-revise loop; why a separate reviewer and measured checks beat self-grading |
+
 ## Excluded
 
 [coniieq/luau-guardrail](https://github.com/coniieq/luau-guardrail) was listed as a source but is not used or

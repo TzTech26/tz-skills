@@ -21,8 +21,10 @@ was checked against create.roblox.com on 2026-12-01; `references/deprecated.md` 
 | `references/deprecated.md` | Before using an API you are not sure about |
 | `scripts/BuildKit.luau` | Paste at the top of every building `execute_luau` call |
 | `scripts/OverlapCheck.luau` | Run after every build phase; must report zero overlaps and zero coplanar |
+| `scripts/BuildStats.luau` | Run with the screenshots each pass; flags plain surfaces, flat palettes, unlit neon |
 
-For how screens look, the `ui-design` skill (same plugin) has the game-UI style rules and a GUI scanner.
+For how screens look, the `ui-design` skill (same plugin) has the game-UI style rules and a GUI scanner; for
+game icons, thumbnails and badges, its `references/icons.md`.
 For geometry, the engine-neutral `3d-building` skill (same plugin) has the full placement, looks and verify
 rules; `references/building.md` repeats the core of them so this skill also works alone. For a whole game from
 plan to playtest, use the `roblox-build-loop` skill, which runs on top of this one.
@@ -69,7 +71,10 @@ then `get_studio_state`. Never edit while a playtest runs; a playtest you did no
    `overlaps=0 coplanar=0`.
 4. `screen_capture` from at least four camera positions (eye level at the entrance, high three-quarter,
    opposite side, a close-up), look at each picture and describe it before moving on.
-5. Fix the smallest set of parts, re-run 3 and 4.
+5. Write at least five defects per picture and score the `3d-building` rubric; run `scripts/BuildStats.luau`.
+6. Fix the worst defects, re-run 3 to 5. At least three passes (blockout, detail, dressing); curved or
+   detailed objects come from Blender as meshes (`references/building.md`). Before "done", a fresh subagent
+   that sees only the target and the screenshots lists the worst problems.
 
 Details, numbers and Roblox-specific traps: `references/building.md`.
 

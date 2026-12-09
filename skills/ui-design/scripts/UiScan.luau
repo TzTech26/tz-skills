@@ -12,11 +12,11 @@ local SELF_TEST = false
 local MAX = { -- hits that are fine before it is a flag
 	["default-font"] = 0, emoji = 0, ["font-variety"] = 3, ["black-stroke"] = 2, ["multi-stop-gradient"] = 0,
 	gradient = 2, ["pill-panel"] = 0, ["radius-variety"] = 4, ["card-in-card"] = 2, ["text-scaled"] = 3,
-	["side-border"] = 2, ["rainbow-buttons"] = 0, ["layout-no-padding"] = 2, ["idle-tween"] = 0,
+	["side-border"] = 2, ["rainbow-buttons"] = 0, ["layout-no-padding"] = 2, ["idle-tween"] = 0, wordy = 0,
 }
 local TELL = { ["default-font"] = 10, emoji = 2, ["font-variety"] = 10, ["black-stroke"] = 18, ["multi-stop-gradient"] = 1,
 	gradient = 1, ["pill-panel"] = 8, ["radius-variety"] = 8, ["card-in-card"] = 6, ["text-scaled"] = 9,
-	["side-border"] = 16, ["rainbow-buttons"] = 11, ["layout-no-padding"] = 9, ["idle-tween"] = 17 }
+	["side-border"] = 16, ["rainbow-buttons"] = 11, ["layout-no-padding"] = 9, ["idle-tween"] = 17, wordy = 5 }
 
 type Result = { counts: { [string]: number }, where: { [string]: { string } }, families: { [string]: number }, flags: { string } }
 
@@ -72,6 +72,9 @@ local function scan(root: Instance, readScripts: boolean?): Result
 			if fam:find("legacy") or fam:find("arial") or fam:find("sourcesans") then hit("default-font", o) end
 			if hasEmoji(t.Text) then hit("emoji", o) end
 			if t.TextScaled then hit("text-scaled", o) end
+			-- More than two sentences or 160 characters on one label is usually padding (tell #5).
+			local _, sentences = (t.Text .. " "):gsub("[%.!?]+[%s\"')]", "")
+			if not o:IsA("TextBox") and (sentences > 2 or (utf8.len(t.Text) or 0) > 160) then hit("wordy", o) end
 		end
 		if o:IsA("UIStroke") then
 			local c = o.Color
@@ -178,7 +181,7 @@ if SELF_TEST then
 		return make("ScreenGui", { Name = name }, SG) :: ScreenGui
 	end
 	local bad, good = screen("UiScanSelfTest_Slop"), screen("UiScanSelfTest_Clean")
-	-- Slop: default font, emoji, pill panel, three loud colours, black strokes, rainbow gradient.
+	-- Slop: default font, emoji, pill panel, three loud colours, black strokes, rainbow gradient, padded copy.
 	local panel = make("Frame", { Size = UDim2.fromOffset(320, 220), BackgroundColor3 = Color3.fromRGB(40, 40, 60) }, bad)
 	make("UICorner", { CornerRadius = UDim.new(0.5, 0) }, panel)
 	make("TextLabel", { Text = "Shop 🛒", FontFace = Font.fromEnum(Enum.Font.Legacy), Size = UDim2.fromOffset(200, 40) }, panel)
@@ -186,6 +189,8 @@ if SELF_TEST then
 		local b = make("TextButton", { Text = "Buy", BackgroundColor3 = c, Position = UDim2.fromOffset(10, 60 + i * 40), Size = UDim2.fromOffset(120, 32) }, panel)
 		make("UIStroke", { Color = Color3.new(0, 0, 0), Thickness = 4, ApplyStrokeMode = Enum.ApplyStrokeMode.Border }, b)
 	end
+	make("TextLabel", { Text = "Picks a preset for this device and keeps checking it. It moves up when there is room. Settings stay on this device only.",
+		FontFace = Font.fromEnum(Enum.Font.BuilderSans), Size = UDim2.fromOffset(300, 60), Position = UDim2.fromOffset(10, 200) }, panel)
 	make("UIGradient", { Color = ColorSequence.new({ ColorSequenceKeypoint.new(0, Color3.new(1, 0, 0)),
 		ColorSequenceKeypoint.new(0.5, Color3.new(0, 1, 0)), ColorSequenceKeypoint.new(1, Color3.new(0, 0, 1)) }) }, panel)
 	-- Clean: Builder Sans, one accent button and one quiet button, small radius, thin tinted stroke.
@@ -200,7 +205,7 @@ if SELF_TEST then
 	task.wait() -- let AbsoluteSize settle
 	local rb, rg = scan(bad, false), scan(good, false)
 	bad:Destroy(); good:Destroy()
-	local want = { "default-font", "emoji", "pill-panel", "rainbow-buttons", "black-stroke", "multi-stop-gradient" }
+	local want = { "default-font", "emoji", "pill-panel", "rainbow-buttons", "black-stroke", "multi-stop-gradient", "wordy" }
 	for _, id in want do
 		assert(table.find(rb.flags, id), `self-test: slop sample not flagged for {id}\n{report(rb)}`)
 	end

@@ -1,6 +1,6 @@
 ---
 name: 3d-building
-description: "Place and build 3D objects from code when you cannot see the scene: rooms, buildings, props, maps, levels. Engine-neutral rules for position math (derive every position from a neighbor, named layer heights, grid snapping), avoiding overlaps and z-fighting (no two same-facing faces closer than 0.05 units), structure (one part helper, named groups, pivots, clone with variation), looks (fixed palette, scale from a person and a door, silhouette first, lighting, detail budget) and a build-measure-screenshot-fix loop. Works for Roblox, Three.js, Godot, Blender Python, Unity or any engine; engine notes are in references/engines.md. Use when asked to build, model, place, lay out or fix 3D geometry from scripts, or when a build has gaps, overlaps, flicker, floating or sunken parts."
+description: "Place and build 3D objects from code when you cannot see the scene: rooms, buildings, props, maps, levels. Engine-neutral rules for position math (derive every position from a neighbor, named layer heights, grid snapping), avoiding overlaps and z-fighting (no two same-facing faces closer than 0.05 units), structure (one part helper, named groups, pivots, clone with variation), looks (fixed palette, scale from a person and a door, silhouette first, lighting, detail budget), an effort bar (three passes, written defects, a scored rubric, a cold review by a fresh agent), detailed meshes from headless Blender (script included), and a build-measure-screenshot-fix loop. Works for Roblox, Three.js, Godot, Blender Python, Unity or any engine; engine notes are in references/engines.md. Use when asked to build, model, place, lay out or fix 3D geometry from scripts, or when a build has gaps, overlaps, flicker, floating or sunken parts, or looks blocky, empty or low-effort."
 ---
 
 # Building 3D from code
@@ -10,6 +10,8 @@ one of four mistakes: a coordinate typed from memory, two faces on the same plan
 they should rest on, or a scene judged without looking at it. The rules below prevent each one.
 
 Engine specifics (axes, units, origins, how to measure bounds, depth-bias tools) are in `references/engines.md`.
+Meshes from Blender (curves, organic shapes, hero props) are in `references/blender.md`, with a runnable
+`scripts/blender_prop.py`.
 Read the section for your engine before the first build call. Nothing in this file is tied to one engine.
 
 ## 1. Plan before code
@@ -135,6 +137,41 @@ an axis-aligned box of a rotated part is too big. A checker that reports zero is
 - **Detail budget.** Decide a part count per object and per scene before building and spend it where the player
   looks (eye level, near the entrance). More parts is not better quality.
 
+## 5b. The effort bar
+
+A build that only passes the checker is a blockout, not a deliverable. Code-built scenes fail by looking
+placed: plain boxes, one material, flat light, nothing that says who uses the place. Before calling anything
+done:
+
+- **Have a target.** Before building, write three to five lines on what the finished thing looks like (or find
+  two or three reference images and say what you take from each: shape, palette, the one detail). Judge the
+  screenshots against that target, not against "it has no errors".
+- **At least three passes:** blockout (masses and scale), detail (bevels, trim, panels, handles, seams,
+  supports, layered edges), dressing (props that tell a story: wear, clutter where hands go, signage, light
+  fixtures with real lights). Never stop after the blockout.
+- **Detail density.** Every object the player can walk up to has at least three levels of shape: the mass, its
+  parts (legs, frame, panels), and small parts (bolts, handles, lips, seams). A large surface (more than about
+  4x a person's height in area) is broken by trim, panels, a change of material, or objects against it.
+- **Variation.** Repeated objects differ in rotation, scale or color within a seeded range; at least two
+  materials and three tones per object; no two neighbours identical.
+- **Light and atmosphere are part of the build,** not a final toggle: a key direction, fill, real light
+  sources at fixtures, and fog or atmosphere for depth (section 5).
+
+### Parts or a mesh?
+
+Build with primitives when the shape is boxy, the player edits or collides with it a lot, or it is large
+architecture. Make a mesh (Blender, see `references/blender.md` and `scripts/blender_prop.py`) when any of
+these hold:
+
+- it has curves, bevels on many edges, organic or sculpted shape (vehicles, plants, statues, characters'
+  props, furniture with turned legs, pipes with bends, rocks);
+- it would take more than about 30 primitives to look right, or it is repeated many times (one mesh is one
+  draw and one asset to clone);
+- it is a hero object the camera sees close up (a shop counter, a boss, the thing on the thumbnail).
+
+Do not fake a curve with dozens of tiny parts. Render the mesh in Blender first (the script writes a preview
+PNG) and look at it before importing.
+
 ## 6. Verify loop
 
 Repeat until the checks and the pictures both pass:
@@ -149,8 +186,27 @@ Repeat until the checks and the pictures both pass:
    side (behind the main objects, not only across the room), and one close-up of the busiest detail. Add a top view for layouts. Describe what you see in each
    picture before deciding it is fine: proportions, gaps, floating or sunken parts, flicker patterns, color
    balance, lighting, readability of each prop.
-5. **Fix** the smallest set of parts that explains the problem, then re-run steps 2-4. One hypothesis per fix.
-   If fixing one thing breaks a constraint, ask instead of silently breaking it.
+5. **Critique in writing.** For each picture, list at least five specific defects (what, where, why it reads
+   wrong), then score the rubric below. "Looks good" is not a review. If you cannot find five, look at the
+   picture again at the edges and the background.
+6. **Fix** the worst defects first, the smallest set of parts that explains each, then re-run steps 2-5. One
+   hypothesis per fix. If fixing one thing breaks a constraint, ask instead of silently breaking it.
+7. **Cold review before "done".** When a subagent tool is available, give a fresh reviewer only the target
+   description and the screenshots (not your build log or reasoning) and ask for the ten worst problems. Fix
+   what it finds. The builder grades its own work too kindly; a reviewer that did not build it does not.
+
+| Rubric (score 1-5) | 5 means |
+|---|---|
+| Silhouette | Each main object is recognisable as a black shape from the high view |
+| Scale | Doors, steps, seats and paths fit a person; nothing looks toy-sized or giant by accident |
+| Detail density | The three shape levels on everything near the player; no plain large surface |
+| Material and color | Palette held; at least two materials per object; values separate foreground from background |
+| Light | A clear key direction, readable shadows, light from fixtures, no blown-out or muddy areas |
+| Story | You can tell what the place is for and who uses it without a label |
+| Craft | Zero overlaps and coplanar faces, nothing floating or sunken, edges meet cleanly |
+
+Done means every row scores 4 or more and the defect list holds only things you chose to leave (each with a
+reason).
 
 A picture can lie (a minimized or covered window renders black or stale), so never conclude something is
 missing from one picture alone. Never call a scene done from counts or a checker alone either.
