@@ -1,6 +1,6 @@
 # tz-skills
 
-Private skill share. Every folder in `skills/` is a skill, available two ways:
+Public skill share. Every folder in `skills/` is a skill, available two ways:
 
 | Where | How you get it | Updates |
 |---|---|---|
@@ -44,8 +44,6 @@ Each push rebuilds the zips on the `latest` release.
 ## Install in Claude Code (once per machine)
 
 ```bash
-gh auth login
-gh auth setup-git
 claude plugin marketplace add TzTech26/tz-skills
 claude plugin install tz@tz-skills
 ```
@@ -59,4 +57,4 @@ checks for new commits a few minutes into a session; the new version loads in th
 
 ## Share
 
-The repo is private. Give someone read access (Settings → Collaborators) and they can install it the same way.
+The repo is public. Anyone can install it the same way, with no access to grant.

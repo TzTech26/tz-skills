@@ -1,7 +1,7 @@
 {
   "name": "tz-skills",
   "owner": { "name": "TzTech26" },
-  "description": "Private skill share for TzTech26",
+  "description": "Public skill share for TzTech26",
   "plugins": [
     {
       "name": "tz",
