@@ -29,7 +29,8 @@ Approved by user: <date>
 ## Gates (every version)
 - [ ] Console: no errors or warnings from game scripts
 - [ ] Playtest end to end (join, core action, earn, spend, upgrade, rejoin): PASS
-- [ ] Phone preset (entry-level) and gamepad: every screen usable
+- [ ] DeviceSweep clean on smallest phone, newest phone, tablet, console, desktop; each screenshot reviewed
+- [ ] Gamepad-only run through every menu (Controller Emulator or a real pad); B always backs out
 - [ ] Security review: every item in review.md checked, no open findings
 - [ ] No deprecated APIs
 

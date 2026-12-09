@@ -78,9 +78,8 @@ deprecation; migrate when touching that code. `InputActionLabel` is beta.
 
 ## Testing UI
 
-- Studio **Device Simulator**: entry-level phone, tablet, desktop, console; real-size calibration; on-screen
-  keyboard; network simulation. **Controller Emulator**: play the whole game with a pad.
-- Through MCP: `screen_capture` per device preset during a playtest.
+- **Every device, not just this PC:** follow `devices.md` (device list, Device Simulator and Controller
+  Emulator, the `scripts/DeviceSweep.luau` measure-and-screenshot loop, per-device layouts, console controls).
 - Low graphics quality pass; open and close each menu 10 times and check the descendant count returns to its
   baseline (leaks).
 - `CanvasGroup` costs texture memory and renders blank past the cap; keep it static-sized and use it only for

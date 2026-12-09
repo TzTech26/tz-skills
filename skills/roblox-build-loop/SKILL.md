@@ -65,7 +65,8 @@ All of these, every loop:
 ### 6. Playtest
 
 Start a playtest (ask the user first the first time), run the version's playtest script from `v1.md`: join,
-do the core action, earn, spend, upgrade, leave and rejoin (data kept), on a phone preset and with a gamepad.
+do the core action, earn, spend, upgrade, leave and rejoin (data kept). Then the device loop from `roblox-game`
+`references/devices.md`: `DeviceSweep.luau` plus a screenshot on each device, and a gamepad-only run.
 Drive it with `character_navigation` and input tools; read console markers; capture screens at each step. Stop
 the playtest and confirm it stopped. The playtest subagent (beta) may help but can pass broken things; it never
 counts alone.

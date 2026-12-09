@@ -52,6 +52,17 @@ Read 2026-12-08; everything paraphrased, no code or text copied. Roblox docs dec
 | [ahujasid/blender-mcp](https://github.com/ahujasid/blender-mcp) | GPL-3.0 (MIT up to 2.3.4) | Described only; not used or copied |
 | SceneCraft (arXiv 2403.01248), LL3M (2508.08228), BlenderGym (2504.01786), GPTEval3D (2401.04092) | papers | Render-critique-revise loop; why a separate reviewer and measured checks beat self-grading |
 
+## Sources for device testing, per-device layouts and console controls (2.4.0)
+
+Read 2026-12-08; paraphrased, no code or text copied.
+
+| Source | License | Used for |
+|---|---|---|
+| Roblox Creator Hub: Device Simulator, Controller Emulator, gamepad input, console guidelines, adaptive design, GuiService, UserInputService, HapticService | CC-BY-4.0 (docs source) | Tool locations, `ViewportDisplaySize`, `PreferredInput`, selection APIs, glyph APIs, TV-safe and chat guidance, HapticEffect |
+| Studio MCP `rbx-device-simulator-lua` skill (Roblox, read in Studio) | Roblox | `StudioDeviceSimulatorService` calls and their limits, used by `DeviceSweep.luau` |
+| Microsoft Xbox Accessibility Guideline 101 (text display) | public guidance | 26 px minimum text at 1080p on console |
+| DevForum posts on default gamepad controls | posts | Community report that Select toggles UI selection (marked unverified) |
+
 ## Excluded
 
 [coniieq/luau-guardrail](https://github.com/coniieq/luau-guardrail) was listed as a source but is not used or

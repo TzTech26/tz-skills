@@ -17,11 +17,13 @@ was checked against create.roblox.com on 2026-12-01; `references/deprecated.md` 
 | `references/security.md` | Remotes, anything the client can trigger, economy, anti-exploit |
 | `references/data.md` | DataStores, player data, purchases, passes, paid random items |
 | `references/ui.md` | Any GUI, input or device support; UI frameworks and tools |
+| `references/devices.md` | Testing UI on phone, tablet, console; per-device layouts; gamepad and console controls |
 | `references/game-design.md` | Core loop, onboarding, progression, economy design, playtests, design tools |
 | `references/deprecated.md` | Before using an API you are not sure about |
 | `scripts/BuildKit.luau` | Paste at the top of every building `execute_luau` call |
 | `scripts/OverlapCheck.luau` | Run after every build phase; must report zero overlaps and zero coplanar |
 | `scripts/BuildStats.luau` | Run with the screenshots each pass; flags plain surfaces, flat palettes, unlit neon |
+| `scripts/DeviceSweep.luau` | After any UI change: measures the UI on phone, tablet, console, desktop in the Device Simulator |
 
 For how screens look, the `ui-design` skill (same plugin) has the game-UI style rules and a GUI scanner; for
 game icons, thumbnails and badges, its `references/icons.md`.
@@ -88,12 +90,14 @@ Details, numbers and Roblox-specific traps: `references/building.md`.
   per-player rate limit, then act. Reject; do not clamp (`references/security.md`).
 - Player data: session-locked `UpdateAsync` or ProfileStore; never default data after a failed load; developer
   products granted only from the receipt handler, idempotent on `PurchaseId` (`references/data.md`).
-- UI: Scale plus constraints, safe-area insets set explicitly, touch targets about 44-48 px, gamepad focus
-  handled, tested in Device Simulator on an entry-level phone (`references/ui.md`).
+- UI: Scale plus constraints, safe-area insets set explicitly, touch targets about 44-48 px, a layout per
+  mode (phone, tablet, gamepad, desktop) where one layout does not fit, every action on the pad
+  (`references/ui.md`). Never check only on this PC: run `scripts/DeviceSweep.luau` and screenshot each device
+  (`references/devices.md`).
 
 ## Reviewing a game
 
 Go through, in order: security (`references/security.md` checklist), data and purchases (`references/data.md`
 checklist), deprecated APIs (`references/deprecated.md`), performance (`references/architecture.md`), UI on
-phone and gamepad (`references/ui.md`), then design (`references/game-design.md`). Report each finding with the
+every device and gamepad (`references/devices.md`), then design (`references/game-design.md`). Report each finding with the
 file, the risk in one plain sentence, and the fix.
