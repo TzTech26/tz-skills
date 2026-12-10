@@ -1,6 +1,6 @@
 ---
 name: ui-design
-description: "Make interfaces look designed, not generated: websites, apps, dashboards and game UI (Roblox included). Plans a small token set from the brief (palette, type, spacing, radius, depth, motion), builds with one primary action per view and real hierarchy, and catches the 18 'AI slop' tells (gradient-glow buttons, emoji icons, heavy shadows, cards in cards, glassmorphism, pills everywhere, default fonts, purple or beige palettes, gradient orbs, neon on dark, boring centered layouts, padded copy with fake stats and more). Also game icons, thumbnails and badges (Roblox specs, one-subject rules, staged renders, a contact sheet at real display sizes). Includes a code scanner for web projects, a Luau scanner for Roblox GUIs, and a screenshot review checklist. Use when designing, building, restyling or reviewing any UI, game icon, thumbnail or badge, or when someone says a UI looks generic, cheap, AI-made or 'off'."
+description: "Make interfaces look designed, not generated: websites, apps, dashboards and game UI (Roblox included). Plans a small token set from the brief (palette, type, spacing, radius, depth, motion), builds with one primary action per view and real hierarchy, and catches the 18 'AI slop' tells (gradient-glow buttons, emoji icons, heavy shadows, cards in cards, glassmorphism, pills everywhere, default fonts, purple or beige palettes, gradient orbs, neon on dark, boring centered layouts, padded copy with fake stats and more). Also game icons, thumbnails and badges (Roblox specs, one-subject rules, staged renders, a contact sheet at real display sizes) and game descriptions. Includes a code scanner for web projects, a Luau scanner for Roblox GUIs, and a screenshot review checklist. Use when designing, building, restyling or reviewing any UI, game icon, thumbnail, badge or game description, or when someone says a UI looks generic, cheap, AI-made or 'off'."
 ---
 
 # UI design without the slop
@@ -18,7 +18,7 @@ glass on every card is the tell.
 | `references/slop.md` | Building or reviewing: the 18 tells, how to detect each, what to do instead, when it is fine |
 | `references/fundamentals.md` | Planning tokens: hierarchy, spacing, type, color, depth, shape, icons, charts, motion, copy |
 | `references/game-ui.md` | Any game UI; Roblox fonts, strokes, gradients, token module, HUD rules |
-| `references/icons.md` | Game icons, thumbnails, badges, pass and product images: specs, then the steps in order (references, idea, pose, camera, mask, compose, check) |
+| `references/icons.md` | Game icons, thumbnails, badges, pass and product images: specs, then the steps in order (references, idea, pose, camera, mask, compose, check). Also the game description, written with every thumbnail set |
 | `references/review.md` | After every build pass: the screenshot checklist and how to run the blur and grayscale tests |
 | `scripts/slop-scan.mjs` | Web code: `node scripts/slop-scan.mjs <src-dir>` (`--self-test` first) |
 | `scripts/ThumbStage.luau` | Roblox thumbnails and icons: poses copies of the avatar, sets camera and sun, makes the mask. Paste into `execute_luau` (Client, in a playtest) |
@@ -63,11 +63,12 @@ italic word in an Inter headline, bento grids) becomes tomorrow's slop; a reason
 6. **Depth that means something:** small, neutral shadows only on floating layers (menus, dialogs, popovers);
    dark themes use lighter surfaces for elevation, not glows.
 7. **Text earns its place:** verb-led buttons, 1-3 word labels, no invented numbers, no helper paragraphs where a
-   label would do. **Say it once, then stop.** A description is one sentence that tells the player what changes
-   for them. Do not add a second sentence that explains how it works, restates the first, or reassures ("saved
-   on this device only", "you can change this any time", "never shared"). When a new fact has to go in, rewrite
-   the sentence to include it rather than adding a line, and leave out facts nobody would ask about. Test each
-   sentence: if deleting it loses nothing the player needs to decide, delete it.
+   label would do. **Say it once, then stop.** A description in the UI is one sentence that tells the player what
+   changes for them. Do not add a sentence, a trailing clause or a one-word closer that explains how it works, restates
+   the first part, adds drama, or reassures ("saved on this device only", "you can change this any time"). When a
+   new fact has to go in, rewrite the sentence to include it rather than adding a line, and leave out facts nobody
+   would ask about. Test each sentence, then each part after a comma or period: if deleting it loses nothing the
+   player needs to decide, delete it.
 8. **Motion answers an event** (press, open, reward, error). Nothing loops while idle except a real live status.
 9. **Every interactive element has its states:** default, hover, focus (visible), pressed, disabled; and every
    data view has empty, loading and error states.

@@ -26,7 +26,7 @@ was checked against create.roblox.com on 2026-12-01; `references/deprecated.md` 
 | `scripts/DeviceSweep.luau` | After any UI change: measures the UI on phone, tablet, console, desktop in the Device Simulator |
 
 For how screens look, the `ui-design` skill (same plugin) has the game-UI style rules and a GUI scanner; for
-game icons, thumbnails and badges, its `references/icons.md`.
+game icons, thumbnails, badges and the game description, its `references/icons.md`.
 For geometry, the engine-neutral `3d-building` skill (same plugin) has the full placement, looks and verify
 rules; `references/building.md` repeats the core of them so this skill also works alone. For a whole game from
 plan to playtest, use the `roblox-build-loop` skill, which runs on top of this one.

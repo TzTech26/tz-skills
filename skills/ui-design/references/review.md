@@ -36,8 +36,8 @@ How to run them:
     reason.
 12. **Dark mode:** not pure black; desaturated accents; elevation by lighter surfaces.
 13. **Copy:** verb-led buttons, short labels, no invented numbers, no paragraphs that repeat a heading. Read
-    every description aloud: one sentence, and cut any sentence that explains the mechanism, restates the first,
-    or reassures.
+    every description aloud: one sentence, and cut any sentence, trailing clause or one-word closer that explains
+    the mechanism, restates the first part, adds drama, or reassures.
 14. **Slop count:** go through the 18 tells in `slop.md`; any that appear more than once need a written reason.
 15. **Character:** one or two details that could only belong to this product or game.
 16. **Games:** the checks at the end of `game-ui.md`.

@@ -6,7 +6,7 @@ field notes from roblox-brain and roblox-suite.
 This file is the technical side (layout, insets, input, devices). For how the UI **looks** (one visual
 language from the game's art, a `UITheme` token module, fonts, strokes, gradients, juice, the "slop" tells and a
 GUI scanner), use the `ui-design` skill in this plugin: its `references/game-ui.md` and `scripts/UiScan.luau`.
-Game icons, thumbnails, badges and pass images: `ui-design/references/icons.md` and `scripts/icon-sheet.mjs`.
+Game icons, thumbnails, badges, pass images and the game description: `ui-design/references/icons.md` and `scripts/icon-sheet.mjs`.
 Without it, the short version: set `FontFace` on every label (never Legacy, Arial or SourceSans), fixed text
 sizes from a scale instead of TextScaled, one radius set, strokes a darker shade of the fill (not black), no
 emoji, one loud colour for the main action, and motion only when something happens.

@@ -52,13 +52,17 @@ Web detection uses CSS and Tailwind names; Roblox detection uses GUI objects. `s
   "Get started" three times; filler words (empower, unlock, seamless, leverage).
 - **Detect (auto, Roblox `wordy`):** a label with more than two sentences or 160 characters. Also, by reading: a
   description whose first sentence already answers the question, followed by how it works, a second wording of
-  the same thing, or a reassurance nobody asked for.
+  the same thing, or a reassurance nobody asked for. The extra part is often only a tail: a clause after a comma,
+  or a one-word sentence for drama.
 - **Instead:** delete what the user does not need to act; one key figure with its comparison ("vs last month");
   real data or clearly sample data, never invented claims; progressive disclosure for detail.
 - **Example (graphics setting):** a three-sentence description explained that Auto picks a preset and adjusts
   it, then explained how dynamic resolution trades pixels for frame rate, then added that the setting is saved
   per device. The first half of the first sentence was the whole job: "Picks the best preset for this device
   and adjusts it as you play." The rest repeated it or stated what players already assume.
+- **Example (tails, one game):** "Shadows restart their run. Harder." is done after "run." "Shadow looping mode,
+  where your shadows never stop" is done after "mode". "Leaderboards for every level" keeps its ending, because
+  "for every level" is a fact.
 - **Fine when:** a confirm dialog for something that cannot be undone, or a rule the player must know to play
   (one sentence each).
 

@@ -1,4 +1,4 @@
-# Game icons, badges and thumbnails
+# Game icons, badges, thumbnails and the game description
 
 These images are seen small, beside many others. Specs are from create.roblox.com (checked 2026-12-08). The steps
 come from one game: the owner rejected the first set and liked the second (2026-12-09). There is no click data, so
@@ -103,6 +103,28 @@ example's shape into a script beside the captures and keep that script: a fix is
    separate the subject? Can you tell any two badges apart?
 3. Put the icon and first thumbnail among the tiles from step 1. Do they hold up beside them?
 4. Fix and rerun until each answer is yes. Then show the user. Uploads are public and moderated: ask first.
+
+### 8. Game description
+
+Write one with every thumbnail set, without being asked, and give it as plain text ready to paste. Reason: it goes
+on the same game page, and step 2 already found what to say.
+
+- **Open with the core of the game,** in one or two short sentences: its main rule if that is unusual, else what you
+  do. Not a side feature or an event. The owner kept this one: "Every run you make comes back as a shadow. Touch
+  one, and you go back to the start." Reason: Roblox asks for a summary first, and a player knows the game from it.
+- **Then what the opening did not say:** what else you do and what you aim for, in one or two sentences. If the
+  opening said it all, skip this part. Use the words people search for (obby, tycoon, racing) where they fit.
+- **Then one line per feature, as a plain name:** "A new level every day", "Leaderboards for every level". Add words
+  only for a fact the name does not give. A mode is its name only ("Shadow looping mode"); the game's menu explains
+  it. Reason: the owner called "where your shadows never stop" useless on that line. Use as many lines as the game has real
+  features, not a set number.
+- **Check each feature in the game** (scripts, menus, level list), not in the plan. Reason: text that does not match
+  the game gets it recommended less.
+- **No repeated keywords, other games' names, or Robux and giveaway lines.** Reason: Roblox shows such games less
+  (create.roblox.com, checked 2026-12-10).
+- **Last pass, opening included:** cover each short sentence and each ending after a comma. If no fact is lost, or
+  another line already says it, delete it. Mood lines ("Storms are coming.") go. Keep an ending that helps someone
+  play ("so plan your route").
 
 ## Badges, passes and products
 
