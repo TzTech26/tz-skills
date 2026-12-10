@@ -18,9 +18,11 @@ glass on every card is the tell.
 | `references/slop.md` | Building or reviewing: the 18 tells, how to detect each, what to do instead, when it is fine |
 | `references/fundamentals.md` | Planning tokens: hierarchy, spacing, type, color, depth, shape, icons, charts, motion, copy |
 | `references/game-ui.md` | Any game UI; Roblox fonts, strokes, gradients, token module, HUD rules |
-| `references/icons.md` | Game icons, thumbnails, badges, pass and product images: specs, rules, how to make and check them |
+| `references/icons.md` | Game icons, thumbnails, badges, pass and product images: specs, then the steps in order (references, idea, pose, camera, mask, compose, check) |
 | `references/review.md` | After every build pass: the screenshot checklist and how to run the blur and grayscale tests |
 | `scripts/slop-scan.mjs` | Web code: `node scripts/slop-scan.mjs <src-dir>` (`--self-test` first) |
+| `scripts/ThumbStage.luau` | Roblox thumbnails and icons: poses copies of the avatar, sets camera and sun, makes the mask. Paste into `execute_luau` (Client, in a playtest) |
+| `scripts/thumb-compose.mjs` | Turns a capture and its mask into a thumbnail or icon: cut-out, outlines, lettering (`--self-test` first; needs Chrome or Edge) |
 | `scripts/icon-sheet.mjs` | Icons, badges, thumbnails: contact sheet at real display sizes (`--self-test` first) |
 | `scripts/UiScan.luau` | Roblox: paste into `execute_luau` (Edit) to scan StarterGui; `SELF_TEST = true` first |
 

@@ -1,15 +1,14 @@
 # Game icons, badges and thumbnails
 
-These images sell the game before anyone plays it, and they are seen small. Every rule below follows from two
-facts: players decide in about a second from a tile, and the tile is tiny. Specs are from create.roblox.com
-(checked 2026-12-08); design advice beyond the specs is community practice and is marked as such where it
-matters.
+These images are seen small, beside many others. Specs are from create.roblox.com (checked 2026-12-08). The steps
+come from one game: the owner rejected the first set and liked the second (2026-12-09). There is no click data, so
+do not promise more clicks. Reuse the method, not the look: each game gets its own colors, font, pose and layout.
 
 ## Specs (Roblox)
 
 | Asset | Upload | Seen at | Crop and covers |
 |---|---|---|---|
-| Game icon | square, 512x512 (non-square is rejected), PNG | about 150 px, down to 50 | Shown in Search, Discover, Continue, Favorites, Sponsored. No safe area is documented: keep the subject inside a centered 80%. |
+| Game icon | square, 512x512 (non-square is rejected), PNG | about 150 px, down to 50 | Shown in Search, Discover, Continue, Favorites, Sponsored. No safe area is documented: keep the face or main object inside a centered 80%. |
 | Thumbnail | 16:9, 1920x1080, up to 10 images or videos, under 3 MB for Home | at most 768x432, often 384x216 | Home Recommendations shows the first thumbnail (since 2024). Player count and other metadata cover the bottom strip. |
 | Badge | 512x512 | 150 px at most, smaller in lists | Cropped to a circle. 5 free per game per day, then 100 Robux each. |
 | Game pass, developer product | 512x512 or smaller, JPG/PNG/BMP | 150 and 420 px | Cropped to a circle. |
@@ -25,40 +24,85 @@ matters.
   images get the game less visibility. Videos: no footage that looks better than the game, no real-life footage,
   no voice-over.
 
-## The one-second test
+## Thumbnails and the game icon, in order
 
-Before designing, write one line: **the fantasy** (what the player gets to feel or do). Every image shows that
-line with one subject. "A room drops out from under the crowd and you watch from the safe side" is a fantasy.
-"Party game" is not.
+### 1. References
 
-## Game icon
+Open Roblox Home (16:9 tiles) and the search page for the genre. Write down what 5-10 strong tiles share:
+distance to the character, pose, background, number of words, lettering. Take the principles, copy no art.
+Reason: the rejected set was designed without this, and it looked like a screenshot with a caption.
 
-- **One subject, close.** One character or object filling 60-80% of the square, on a simple background. A face
-  with a strong, readable emotion (shock, glee, fear) beats a neutral one (community practice, widely
-  repeated).
-- **No text,** or at most the game's short logo, large. Words at 150 px are unreadable noise. Never a cropped
-  screenshot.
-- **Contrast with the tiles around it:** Roblox's UI is cool and dark or white; warm, saturated subjects stand
-  out. Separate subject from background by value (light against dark), not only hue.
-- **Lit and shaded,** not flat clip-art: a key light, a rim light behind the subject, a soft shadow. A posed
-  render (Studio or Blender) of the game's real character or hero object reads as a game; a flat vector symbol
-  reads as an app.
-- **Thick strokes, few shapes, no fine detail.** Anything under about 4 px at 512 disappears at 150.
+### 2. Idea
 
-## Thumbnails
+- **One line per image: what the player gets to feel or do.** "A room drops out from under the crowd and you
+  watch from the safe side" works. "Party game" does not. Show that line with one subject.
+- **Make 3-5 thumbnails with different ideas,** for example the mechanic, the rule, the social moment, the payoff.
+  Reason: Thumbnail Personalization needs variants that differ. Keep type and color language the same across
+  the set so it reads as one game.
+- **The icon is its own picture,** not a crop of a thumbnail. Reason: a crowd that works at 384 px is one dark blob
+  at 150 px. Use one subject and at most two separate, simple shapes behind it.
+- **Words:** none in the icon (unreadable at 50 px; a short logo is the one exception). Zero to three in a
+  thumbnail, naming the idea; a comparison can have one short label per side.
 
-- **Show the moment,** not the map: the mechanic at its peak (the floor dropping, the reveal, the win), one
-  focal point, about five elements at most. The camera is close enough that characters are big (the main one
-  fills about 40% of the height; a guideline, not a rule).
-- **Stage it, do not just screenshot it:** pose the characters (R15 and the Animation Editor; expressions with
-  `FaceControls`), light it (key, fill, a strong rim; `ColorCorrection` for contrast and saturation), lower the
-  camera's field of view for a portrait feel, and hide name tags and UI. Then capture.
-- **Text:** zero to three large words that name a mechanic or update ("MINORITY WINS"), at least about 40 px
-  tall at 1920 wide, kept off the bottom strip. No paragraphs, no banners that cover a third of the frame.
-- **Make 3-5 that differ** (the mechanic, the social moment, the payoff) and turn on Thumbnail
-  Personalization. Update them when the game updates.
-- **Branding stays consistent,** not identical: the same type and color language across the set, different
-  compositions.
+### 3. Pose
+
+Use `scripts/ThumbStage.luau`. It clones the player's avatar in a playtest, sets every joint by angle and sets
+the face. Write your own `SHOT`, `POSES`, `FACE` and `OTHER_LOOK`; the values in the file are one example.
+
+- **Hero faces the camera, limbs away from the body, a clear emotion.** Reason: at tile size only the silhouette
+  and the face are left. A default run animation seen from the side or behind shows neither.
+- **Other figures act toward the hero** (chase, reach, cheer). Reason: this tells the story without words.
+- It supports R15 avatars only. For a monster, pet or vehicle, pose it yourself and give it the same two mask
+  colors. For an object, a Blender render works too (`3d-building/scripts/blender_prop.py`).
+
+### 4. Camera and light
+
+- **Close, in front of the hero, below chest height, looking slightly up.** The hero fills about 55% of the
+  height of a thumbnail. Reason: the rejected heroes filled about 35% and were lost at 384 px. In the icon the
+  head and arms fill the square; legs and hands may reach the edge.
+- **Off center in a thumbnail,** to leave one clear area for the words.
+- **Field of view about 45-55, tilted about 5 degrees,** if the idea has speed or danger. Keep it level for a calm
+  game. Reason: tilt reads as motion.
+- **Sun behind the camera and to one side.** The script finds it. Reason: a backlit face is a dark patch.
+- **Capture at exactly 1920x1080.** The setup and cleanup code is at the top of the script.
+
+### 5. Mask
+
+Run `STEP = "stage"` and capture. Run `STEP = "mask"` and capture again without moving anything. The second image
+has the hero in magenta and the others in green. Reason: it cuts the figures out exactly, so they can get
+outlines, stand in front of words and keep their colors.
+
+Take captures one at a time (parallel ones timed out). Claude Code saves each `screen_capture` as a JPG and prints
+its path: copy both next to your compose script. Another session in the same Studio can stop your playtest.
+
+### 6. Compose
+
+`scripts/thumb-compose.mjs` (Node plus Chrome or Edge) has the functions and one short `example`. Copy the
+example's shape into a script beside the captures and keep that script: a fix is then a rerun.
+
+- **Order:** background, speed lines, others, words, hero. Reason: the hero stays in front and may overlap a word.
+- **Outlines:** hero 7-8 px solid at 1920 wide, others 5-6 px in a second color plus a 20-26 px glow, icon about
+  8 px at 512. Reason: a Roblox `Highlight` outline is 1-2 px and disappears at tile size. Keep the hero's own
+  glow to about 10 px, or it washes out dark figures beside it.
+- **Lettering:** a heavy display font that fits the game. Roblox Studio ships many in `content/fonts`; check the
+  license of any other. Capitals at least about 120 px tall at 1920. Reason: that is 24 px on a 384 px tile; the
+  rejected set had 60 px letters in a plain UI font, 12 px on the tile. Give it a thick dark slab, a colored side
+  and a gradient face (`word` does this), and one key word in a second color. Tilt it if the camera is tilted.
+- **Keep words off the bottom strip** (metadata covers it) and off faces. Check what each word hides.
+- **Background:** simple, and different in brightness from the hero, not only in hue. Speed lines only for speed,
+  faint, starting away from the hero (strong ones look like cracks).
+- **Recoloring (`grade`) is a risk, not a default.** Reason: policy wants images that show the real game. Tell the
+  user when a color in the image is not in the game.
+
+### 7. Check at small size
+
+1. Build the sheet: `node scripts/icon-sheet.mjs sheet.html --icon icon.png --thumb t1.jpg t2.jpg --badge b1.png`.
+   Screenshot it. It shows real display sizes and crops, blur and grayscale, and marks wrong pixel sizes.
+2. Judge only from the sheet. Write the answers: what is the subject at 50 px (icon), 256 px (thumbnail) or 40 px
+   (badge)? Can you read every word at 256 px? Does the blurred copy keep a clear shape? Does grayscale still
+   separate the subject? Can you tell any two badges apart?
+3. Put the icon and first thumbnail among the tiles from step 1. Do they hold up beside them?
+4. Fix and rerun until each answer is yes. Then show the user. Uploads are public and moderated: ask first.
 
 ## Badges, passes and products
 
@@ -72,56 +116,18 @@ line with one subject. "A room drops out from under the crowd and you watch from
 - **Rarity or tier by shape and color,** for example bronze, silver and gold rims, or a bigger, brighter
   subject for rarer badges.
 - **Passes and products show what you get** (the item, the power, the pet), not a coin or a generic star.
-
-## Making them
-
-Pick the route that shows the real game best:
-
-1. **Studio render** (default for thumbnails): a staged scene in a separate place or far from the map, with
-   the game's real assets and avatars. Capture with `screen_capture`; for exact sizes use a Device Simulator
-   custom device at the target resolution. `Highlight` gives clean outlines (up to 255 per scene).
-2. **Blender render** (best for icons and badges of objects): import or rebuild the subject, three-point area
-   lighting, 50-85 mm lens, render at exactly 512x512 or 1920x1080 (`3d-building/scripts/blender_prop.py`'s
-   preview setup is a starting point; EEVEE is fast, Cycles has better bounce light).
-3. **Vector or HTML** (only for flat UI-style icons such as small in-game currency or button icons): SVG or
-   HTML/CSS, screenshotted at the exact size. Not for the game icon or thumbnails.
-
-Compose text and export at the exact pixel size. Keep the layered source (scene file, Blender file or SVG) next
-to the export so a fix is a re-render, not a repaint.
-
-## Check
-
-1. Build a contact sheet: `node scripts/icon-sheet.mjs sheet.html --icon icon.png --badge b1.png b2.png
-   --thumb t1.png t2.png` and screenshot it. It shows each image at its real display sizes, with the platform's
-   crop, on dark and light, blurred and in grayscale, and the set side by side, and it marks wrong pixel sizes.
-2. Judge only from the sheet. For each image answer in writing: what is the subject at 50 px (icon) or 40 px
-   (badge)? Does the blurred copy still show a clear shape? Does the grayscale copy still separate subject from
-   background? Can you tell any two badges apart without reading?
-3. For the game icon and first thumbnail, also place them among 8-10 current front-page tiles (screenshot
-   Roblox's Home or Search) and check that they stand out.
-4. Fix and re-render until each answer is yes. Then upload; uploads are moderated, so ask the user first.
+- **Flat vector or HTML art** is only for small in-game icons (currency, buttons), not for the game icon or
+  thumbnails. Reason: a flat symbol reads as an app, not a game.
 
 ## Common mistakes
 
-| Mistake | Fix |
+| Seen | Fix |
 |---|---|
-| Every badge uses one frame (same disc, same dotted ring) with a different word | One style, different subject, silhouette and hue per badge |
-| Badge name written inside the badge | Delete it; the name is shown beside it |
-| Decorative rings, bulbs or borders at the rim | Delete; let the subject fill the circle |
-| Flat clip-art with thick black outlines | Shaded render, value contrast, a colored rim light |
-| The same dark background on every asset | Pick a background per asset that contrasts with its subject |
-| Thumbnail is a plain screenshot with flat light and tiny far-away avatars | Stage it: close camera, posed characters, key and rim light, color grade |
-| A big text banner over the thumbnail | Zero to three large words, away from the bottom strip |
-| Square icon made from a cropped screenshot with words | One character or object, close, no text |
-| Judged at full size | Judge from the contact sheet at display sizes |
-| One thumbnail only | 3-5 different ones with Thumbnail Personalization on |
-| "FREE", "#1", "UPDATE 50% OFF" | Remove; against policy and it lowers visibility |
-
-## Example review (a party game's first set, 2026-12-08)
-
-Six badges shared one template: a navy disc, a ring of 32 yellow dots at the rim, a flat outlined symbol
-filling about a third of the circle, and the badge name in yellow under it. On the contact sheet at 40 px they
-were six identical dotted circles: the text was a smear, the dots were the loudest thing, and only the green
-"Revive" badge differed. The icon was a crop of a gameplay screenshot with two words over it, unreadable at
-50 px. The thumbnails had the right idea (the real mechanic, short captions) but flat lighting, small avatars
-and a dark banner covering about a fifth of the frame. The fixes are the first eight rows of the table above.
+| Plain screenshot: far camera, hero from behind, default animation | Steps 3 and 4 |
+| Caption in a UI font, flat and thin | Step 6, lettering |
+| Clothes or skin color missing on a posed clone | Keep the clone's Humanoid |
+| Rings or specks around a figure | Bits of mask: `k.despeckle(fig, 0.2)` drops shapes under 20% of the biggest |
+| Crowd is one dark blob | Fewer figures, with gaps between the silhouettes |
+| A dark banner behind the text | Delete it; the slab behind the letters does that job |
+| Every badge uses one frame with a different word | One style, different subject, silhouette and hue |
+| Flat clip-art icon with thick black outlines | Shaded render of the game's real character or object |
