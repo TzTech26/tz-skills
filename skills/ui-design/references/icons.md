@@ -114,10 +114,12 @@ on the same game page, and step 2 already found what to say.
   one, and you go back to the start." Reason: Roblox asks for a summary first, and a player knows the game from it.
 - **Then what the opening did not say:** what else you do and what you aim for, in one or two sentences. If the
   opening said it all, skip this part. Use the words people search for (obby, tycoon, racing) where they fit.
-- **Then one line per feature, as a plain name:** "A new level every day", "Leaderboards for every level". Add words
-  only for a fact the name does not give. A mode is its name only ("Shadow looping mode"); the game's menu explains
-  it. Reason: the owner called "where your shadows never stop" useless on that line. Use as many lines as the game has real
-  features, not a set number.
+- **Most descriptions end there, with no feature list.** Do not list counts ("8 tracks", "20 cars", "12 players per
+  race"). Reason: the owner dislikes it; it reads like a spec sheet and gives no reason to play. If a feature
+  matters, put it in a sentence above.
+- **Add a short list only when its lines together show something the sentences do not,** such as why to come back.
+  The owner liked "A new level every day", "A boss level every 7th level", "Leaderboards for every level" because it
+  showed a daily cycle. In a list, a mode is its name only; "where your shadows never stop" told players nothing.
 - **Check each feature in the game** (scripts, menus, level list), not in the plan. Reason: text that does not match
   the game gets it recommended less.
 - **No repeated keywords, other games' names, or Robux and giveaway lines.** Reason: Roblox shows such games less
