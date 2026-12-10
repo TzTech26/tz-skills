@@ -1,6 +1,6 @@
 ---
 name: story-writer
-description: End-to-end pipeline for long serial stories written for text-to-speech listening (creature-power stories, fan fiction, any new world). A manager plans each chapter, subagents plan scenes and write prose, and a separate checker and cold reader review the draft. Built to stop the known problems: stories that fall off once the first big question is answered, the same scene shape repeated with different people, praise or one-off requests turning into habits, invented character habits, rule lists growing until the writing is box-checking, implausible traps, and padded chapters. Use when asked to start a new story, write or continue a chapter, plan a chapter, review or fix a chapter, or record feedback on a story.
+description: "End-to-end pipeline for long serial stories written for text-to-speech listening (creature-power stories, fan fiction, any new world). A manager plans each chapter, subagents plan scenes and write prose, and a separate checker and cold reader review the draft. Built to stop the known problems: stories that fall off once the first big question is answered, the same scene shape repeated with different people, praise or one-off requests turning into habits, invented character habits, rule lists growing until the writing is box-checking, implausible traps, and padded chapters. Use when asked to start a new story, write or continue a chapter, plan a chapter, review or fix a chapter, or record feedback on a story."
 ---
 
 # Story Writer
