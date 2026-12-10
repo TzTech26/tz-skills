@@ -109,24 +109,24 @@ example's shape into a script beside the captures and keep that script: a fix is
 Write one with every thumbnail set, without being asked, and give it as plain text ready to paste. Reason: it goes
 on the same game page, and step 2 already found what to say.
 
-- **Open with the core of the game,** in one or two short sentences: its main rule if that is unusual, else what you
-  do. Not a side feature or an event. The owner kept this one: "Every run you make comes back as a shadow. Touch
-  one, and you go back to the start." Reason: Roblox asks for a summary first, and a player knows the game from it.
-- **Then what the opening did not say:** what else you do and what you aim for, in one or two sentences. If the
-  opening said it all, skip this part. Use the words people search for (obby, tycoon, racing) where they fit.
-- **Most descriptions end there, with no feature list.** Do not list counts ("8 tracks", "20 cars", "12 players per
-  race"). Reason: the owner dislikes it; it reads like a spec sheet and gives no reason to play. If a feature
-  matters, put it in a sentence above.
-- **Add a short list only when its lines together show something the sentences do not,** such as why to come back.
-  The owner liked "A new level every day", "A boss level every 7th level", "Leaderboards for every level" because it
-  showed a daily cycle. In a list, a mode is its name only; "where your shadows never stop" told players nothing.
-- **Check each feature in the game** (scripts, menus, level list), not in the plan. Reason: text that does not match
+- **Its job: sum up the whole game as fast as you can, and hook the reader.** A quick paragraph is fine, and so are a
+  few short sentences. Pick what reads best for this game.
+- **Start with the most interesting true thing about the core of the game:** its main rule if that is unusual, else
+  what you do and what makes it hard or fun. The owner kept this one: "Every run you make comes back as a shadow.
+  Touch one, and you go back to the start." Reason: Roblox asks for a summary first.
+- **Every sentence is about the whole game.** Leave out a side mode, one upgrade or one event, unless the game is
+  built around it. Reason: a sentence on one mode ("In Night Shift mode the lights are off...") shows off one feature
+  and stops summing up the game. You do not have to use every fact you have.
+- **Normally no feature list, and never a list of counts** ("8 tracks", "20 cars"). Reason: the owner dislikes it. A
+  short list is fine when its lines together show how the game works over time. The owner liked "A new level every
+  day", "A boss level every 7th level", "Leaderboards for every level" because it showed a daily cycle.
+- **Use the words people search for** (obby, tycoon, racing) where they fit.
+- **Check each claim in the game** (scripts, menus, level list), not in the plan. Reason: text that does not match
   the game gets it recommended less.
 - **No repeated keywords, other games' names, or Robux and giveaway lines.** Reason: Roblox shows such games less
   (create.roblox.com, checked 2026-12-10).
-- **Last pass, opening included:** cover each short sentence and each ending after a comma. If no fact is lost, or
-  another line already says it, delete it. Mood lines ("Storms are coming.") go. Keep an ending that helps someone
-  play ("so plan your route").
+- **Last pass:** read it aloud. Cut what repeats another part, and endings that add no fact ("Storms are coming.").
+  Keep an ending that helps someone play ("so plan your route").
 
 ## Badges, passes and products
 
