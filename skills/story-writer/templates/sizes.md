@@ -14,3 +14,6 @@ Tag every number [user], [guide], [canon] or [invented]. If a scene depends on a
   - possible: [lean against the side, curl the tail around at a distance, ride on the head, held in the palm]
   - impossible: [tail across a lap, hand on a shoulder]
   - covering someone with [part] means: [shelter / hiding / possessiveness]
+- Pointing and singling out: [which part can single out what. A part singles out only a target about its own size or bigger]
+- Breath and air: [where it leaves the body and which way it goes. Someone out of that line feels nothing]
+- Reach: [how far head, arms and tail reach, plus a lunge. A careful person stays outside this unless the scene gives a reason]

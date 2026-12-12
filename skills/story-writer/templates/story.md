@@ -12,6 +12,9 @@ Updated: [date], after chapter [N]
 ## Voice
 [POV, tense, narrator. Chapter length: 25 to 45 minutes, aim 35, about 10,000 words.]
 
+## Writing style
+[Main style from `<skill folder>\references\writing-styles.md`, and why it fits. Chapters in another style: ch N, style, reason.]
+
 ## How hurtable the hero is (set at kickoff, only for this story)
 [near-invincible / tough but can be badly hurt / can come close to death. Dies: no, unless stated.]
 
@@ -38,7 +41,8 @@ Normal span for a group is 3 to 5 chapters. A mystery runs as long as it is genu
 
 ## State at the end of the last chapter
 - Where everyone is:
-- What each main character knows (and how they learned it):
+- What each character knows, suspects and does not know (rules: "What they know" in `<skill folder>\references\characters.md`):
+  - [Name]: knows [fact, and how they learned it]. Suspects [guess, and what it rests on]. Does not know [facts that matter to their choices].
 - What's carried, hurt, owed, promised:
 - Open set-ups waiting for a payoff:
 

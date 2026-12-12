@@ -44,7 +44,7 @@ If the scope or frequency really could go more than one way, ask with one short 
 
 Tag every trait, habit, catchphrase, like or dislike in the character notes:
 
-- `[user]`: the user said it. It can recur, as strongly as they described it.
+- `[user]`: the user said it. It can recur, as strongly as they described it. The tag needs a source: words the user actually wrote, in the prompt, in chat or in `feedback.md`. Something that only fits what the user said is `[invented]`. When one line mixes both, tag each part. Why: one wrong `[user]` tag let an invented detail pass as the user's and recur.
 - `[invented]`: the manager or writer made it up. It can appear once when the moment calls for it, and it never becomes a habit, running bit or catchphrase unless the user confirms it.
 - `[guide]`: from the world guide files in `<world guide folder>`. Treat it like `[user]`, but remember the guide files list what a character *can* do and tends to like. They are not checklists.
 

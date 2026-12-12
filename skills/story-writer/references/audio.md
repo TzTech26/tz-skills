@@ -5,7 +5,8 @@ The user listens to the stories rather than reading them. Listeners can't glance
 ## Sentences
 
 - One main idea per sentence. Vary the length, but avoid long sentences with stacked clauses.
-- Never hang a plot fact on one quick clause. Give an important fact its own sentence, and call back to it later.
+- Never hang a plot fact on one quick clause. Give an important fact its own sentence. If the listener needs it again later, bring back the fact, never a conclusion drawn from it. Clear facts are the point; spelling out what they mean is not (see `style.md`, rule 28).
+- Prefer the common word most listeners know. A less common word is fine when no common word fits, with enough around it to understand it. A listener can't stop to look a word up. This is a light preference, not a ban.
 - Repetition annoys sooner in audio than on the page. Repeated words, images and beats stand out even more.
 - Avoid words spelled the same but said differently when the voice might guess wrong: read, lead, tear, live, minute, wind, close, present.
 - Keep the important names distinct in their first sound. Respell any name the voice says wrong, but only if the user asks, since it changes the text.

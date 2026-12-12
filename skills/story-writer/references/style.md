@@ -18,6 +18,7 @@ The rules describe a fault to reduce, not a word to ban. One instance that does 
    - Why: same as above. It is a writing tic, and the ear catches it fast.
 3. **Say the exact thing.** Never hide a fact behind "when you tell him", "the technique", "something" or "what he saw". Use the real name of the move, the person and the place. When a character explains something, write the explanation as dialogue.
    - Why: the prose kept avoiding names, and the listener lost track of what actually happened.
+   - This rule is about naming things. It never means explaining to the listener what the facts add up to (rule 28).
 4. **Use the world's own words.** If the world has a name for a thing (a jutsu, a species, a weapon, a rank), use it. Never swap in a vague description such as "a ball of chakra" or "the big lizard".
 5. **Name known things. Do not re-describe them.** Anything the characters and the listener already know is named, not described. Describe a new form, power or creature once, when it first appears, then give it a short name and use that.
    - Why: repeated description is padding to the ear.
@@ -57,3 +58,12 @@ The rules describe a fault to reduce, not a word to ban. One instance that does 
 ## Chapter titles
 
 27. **A title names the main turn of the whole chapter.** A few words. Never a full sentence and never a line of dialogue. Do not repeat a key word from nearby chapter titles. Choose it after the chapter is planned, not before.
+
+## Clues and conclusions
+
+28. **Let the listener conclude.** Give the facts and let the listener work out what they mean. The POV character may have one short thought about what he believes. Do not repeat a conclusion, and do not explain what the listener can already see.
+    - Why: the narration kept telling the listener what to conclude and then said it again. Working it out is part of the fun.
+29. **Quiet set-ups.** A set-up is a detail the listener notices, never a line that says what will happen. Some details should not fit the obvious guess, so the listener starts to doubt it.
+    - Why: a blatant set-up spoils the payoff, and a story with no doubt in it has nothing to work out.
+30. **A guess stays a guess.** A character says and thinks a suspicion as a suspicion until something on the page confirms it. A smart character notices what does not fit and weighs it. He can still be wrong.
+    - Why: guesses stated as facts made the hero sound like he had read the plan, and missed clues made a smart hero look slow.

@@ -4,6 +4,8 @@ Behind the scenes only. The prose never states tiers, counts or wait times. The 
 
 Tag every line [user], [guide], [canon] or [invented]. If a scene depends on a fact nobody has given, ask the user.
 
+Most of this file is unknown to the characters. When a fact goes into a writer brief, mark which characters know it and how they learned it. A fact nobody on the page knows shapes events, never lines or thoughts.
+
 ## Baseline
 - Ordinary people here: [what an unnamed person, worker, guard or officer can do and has on them]
 - Ordinary places here: [what an unnamed home, shop, station or camp has]

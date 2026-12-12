@@ -48,6 +48,7 @@ When a story couldn't hurt the hero, the old writers reached for elaborate contr
 - Plans can and should go wrong sometimes, the way real plans do.
 - A villain's gear fits who he is.
 - Rare people and rare means arrive only with a chain and after a delay. See `rarity.md`.
+- **Lucky breaks add up.** Small chance events that help the hero are fine one or two at a time. A run of them in one chapter reads as the writer's hand. Past two, make something else go wrong or cost him. The timeline lists every break, so the count is visible before writing.
 
 ## Threads: what keeps a story moving
 
@@ -74,6 +75,7 @@ A thread is any open question: a mystery, a villain group, a relationship, a wan
   - Sometimes a clean win is right. Just not always.
 - **Something changes** in every scene. If nothing changes, cut the scene or fold it into a line.
 - **Payoffs on the page.** Anything built up gets delivered in full when it's due. Never cut a payoff to obey a rule; ask instead. A delivered payoff should plant the next want.
+- **Set-ups and clues stay quiet.** A set-up is a small detail that makes the listener think. It never says what will happen. Mix in details that don't fit the obvious guess, so the listener starts to doubt it. A smart POV character notices those details too and weighs them, but the rest of what he knows can still point him the wrong way. The prose gives the detail and his reaction, never the verdict. See `style.md`, rules 28 to 30.
 - **Endings:** close on a new question, a decision, a reveal or a threat. A warm sleeping scene can sit inside the chapter, but it shouldn't be the final beat by habit.
 - **No recaps.** One to three sentences of reorientation at most, woven in. Never "I told him all of it" followed by the whole story again.
 
