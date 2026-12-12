@@ -47,6 +47,7 @@ When a story couldn't hurt the hero, the old writers reached for elaborate contr
 - Bait into a room, a road or an area: fine. Exact choreography: no.
 - Plans can and should go wrong sometimes, the way real plans do.
 - A villain's gear fits who he is.
+- Rare people and rare means arrive only with a chain and after a delay. See `rarity.md`.
 
 ## Threads: what keeps a story moving
 

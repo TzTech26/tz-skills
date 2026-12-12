@@ -15,6 +15,15 @@ Read these first:
   - [paste the layouts from References\places.md for the places in this chapter]
 
   Every contact between a giant and a person, and every entry into a building or tight space, must fit these numbers. Choose contact that matches what the character means: laying a tail beside someone, curling it around them and covering them say different things.
+- The people in this chapter:
+  - [paste the cast.md entries for this chapter's characters: goal, top priorities, voice]
+
+  When a character chooses, they choose by these priorities, and the timelines name each choice. Give every speaker their own words and rhythm, so a listener can tell who is talking without the name. Show accents through word choice only, never through spelling.
+- What each side has in this chapter:
+  - [paste the plain facts from means.md: who is ordinary, what each side has on hand, what arrives and at about what point]
+
+  Unnamed people are ordinary at their jobs. Nothing arrives before its time.
+- These notes shape what people do and say. The prose never states them: no narration of what someone values most, and no explaining how rare or far away something is. Show it through choices, costs, waiting and what people make do with.
 - [Any guide files, e.g. <world guide folder>\<creature>\<creature spec file>.txt, for what characters can do. These are abilities, not a checklist.]
 
 Write to [story folder]\[Chapter title] - Chapter [N].txt.

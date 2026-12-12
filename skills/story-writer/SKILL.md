@@ -1,6 +1,6 @@
 ---
 name: story-writer
-description: "End-to-end pipeline for long serial stories written for text-to-speech listening (creature-power stories, fan fiction, any new world). A manager plans each chapter, subagents plan scenes and write prose, and a separate checker and cold reader review the draft. Built to stop the known problems: stories that fall off once the first big question is answered, the same scene shape repeated with different people, praise or one-off requests turning into habits, invented character habits, rule lists growing until the writing is box-checking, implausible traps, and padded chapters. Use when asked to start a new story, write or continue a chapter, plan a chapter, review or fix a chapter, or record feedback on a story."
+description: "End-to-end pipeline for long serial stories written for text-to-speech listening (creature-power stories, fan fiction, any new world). A manager plans each chapter, subagents plan scenes and write prose, and a separate checker and cold reader review the draft. Built to stop the known problems: stories that fall off once the first big question is answered, the same scene shape repeated with different people, praise or one-off requests turning into habits, invented character habits, characters who all sound alike or act only for the plot, the best people and rarest gear always on hand, rule lists growing until the writing is box-checking, implausible traps, and padded chapters. Use when asked to start a new story, write or continue a chapter, plan a chapter, review or fix a chapter, or record feedback on a story."
 ---
 
 # Story Writer
@@ -46,7 +46,10 @@ Steps 1 and 9 happen once per story or per piece of feedback. Steps 2 to 8 run f
 - Make the folder from `templates/`. Keep the existing naming: `[Chapter title] - Chapter [N].txt`, notes in `References/`.
 - Ask the kickoff questions in `references/kickoff.md`. They cover premise, cast, world rules source, POV and tense, chapter length, where the tension comes from, the first long-running thread, what's off-limits, and whether the user wants to approve each chapter plan.
 - Fill `References/story.md`. Keep its "Live rules" section under one page.
-- For an **existing** story, read its `References/` folder and adapt. Don't restructure its files without asking.
+- Draft `References/cast.md` (each character's goal, ranked priorities and voice; see `references/characters.md`). Show the main characters' entries to the user and ask for corrections in one batch.
+- Draft `References/means.md` (the baseline for ordinary people and places, the notable people and means with their tier, and response times; see `references/rarity.md`).
+- Both files are behind the scenes. The prose never states them. It shows them through choices, costs, lines and delays.
+- For an **existing** story, read its `References/` folder and adapt. Don't restructure its files without asking. If it has no `cast.md` or `means.md`, add them as new files before the next chapter and confirm the main cast entries with the user.
 
 ### 2. Read before planning
 
@@ -54,6 +57,7 @@ Read these, in this order:
 
 - `References/story.md`: the state, the threads, the live rules.
 - `References/feedback.md`.
+- `References/cast.md` and `References/means.md`.
 - The last chapter's final scene.
 - `References/ledger.md`: the used shapes and beats. The ledger is for you and the checker only. Never put it in a writer's brief.
 - Any world guide files the story uses. Re-check their dates; the user may have edited them.
@@ -85,6 +89,8 @@ Use `references/craft.md`. Every chapter plan must answer:
   - Every story with a giant has `References/sizes.md`, which lists each body part with a comparison to a person and what it fits through.
   - Every recurring place or interior is in `References/places.md`, with its layout, openings and any damage. A place never changes without asking the user.
   - Physical contact matches the scale and what the character means. Laying a tail beside someone, curling it around them and covering them are different acts.
+- **Choices:** find every point where a character must pick between two things (who to save first, the goal or a person, stay or chase). Each one is decided by that character's priorities in `cast.md`. If the plan needs someone to act against their order, give them a cause and a cost on the page, or change the plan. Use clashing priorities between allies as a tension source. See `references/characters.md`.
+- **Means and rarity:** list every Skilled-or-higher person and every Specialized-or-rarer means in play, with its chain: why it is here now, who called it, and how long it took. Unnamed people are ordinary. Nothing rare turns up by coincidence, in either direction. Money and rank shorten a wait but never remove it. If the plot needs a convenient arrival, change the plan. See `references/rarity.md`.
 - **Plausibility:** plans and traps must be simple enough to explain in two sentences. Bait into a room or an area is fine. Precision contraptions that need people to stand in an exact spot are not. Plans can go wrong, and that's good.
 - **Length:** the default target is 25 to 45 minutes of listening, aiming for about 35. At about 285 words a minute (10,000 words is about 35 minutes), that's about 7,000 to 13,000 words, aiming for about 10,000.
   - Budget the words by scene, and put most of them in the scenes a listener would retell.
@@ -109,7 +115,7 @@ A planner subagent writes `drafting/chapter-N/scene-K-timeline.md` for each scen
 
 - **Fights and busy scenes:** time-stamped beats, with one line under each beat for every character on the field plus the ground. This forces simultaneous action instead of turn-taking.
 - **Quiet scenes:** a short beat list.
-- **Every timeline also has:** the scene's problem, set-ups and pay-offs, positions at the end, damage, and numbered dialogue lines (jokes as real exchanges).
+- **Every timeline also has:** the scene's problem, set-ups and pay-offs, the choices and the priority that decides each one, the means in play with their chains, positions at the end, damage, and numbered dialogue lines (jokes as real exchanges, each line in its speaker's voice from `cast.md`).
 - The planner follows the dialogue and fight sections of `references/style.md`: short lines, jokes with answers, everyone acting at once, powers used in varied ways.
 - Read every timeline in full yourself, and fix continuity against `story.md` before writing starts.
 
@@ -117,14 +123,14 @@ A planner subagent writes `drafting/chapter-N/scene-K-timeline.md` for each scen
 
 Brief one writer subagent for the whole chapter (one voice), using `templates/writer-brief.md`:
 
-- **Give it:** the timelines, the end of the previous chapter, the state from `story.md`, and the short list of live rules (5 to 7, each with its reason).
-- **Don't give it:** the ledger, ban lists, or the full text of older chapters. Naming banned things primes them, and reading old prose makes it copy itself.
+- **Give it:** the timelines, the end of the previous chapter, the state from `story.md`, the short list of live rules (5 to 7, each with its reason), the `cast.md` entries for this chapter's characters, and the plain facts from `means.md` for this chapter (who is ordinary, what each side has on hand, what arrives and when).
+- **Don't give it:** the ledger, ban lists, the full text of older chapters, or the tiers and counts from `means.md`. Naming banned things primes them, and reading old prose makes it copy itself.
 
 ### 7. Check and cold read
 
 Run two separate subagents in parallel:
 
-- **Checker** (`templates/checker-brief.md`). It runs `scripts/check.ps1`, which covers banned characters, word count, minutes, phrases repeated from earlier chapters and phrases repeated within the chapter. It then reads the whole chapter against the ledger, `feedback.md`, the knowledge rules, plausibility, payoffs and the audio rules in `references/audio.md`. It reports problems with line numbers.
+- **Checker** (`templates/checker-brief.md`). It runs `scripts/check.ps1`, which covers banned characters, word count, minutes, phrases repeated from earlier chapters and phrases repeated within the chapter. It then reads the whole chapter against the ledger, `feedback.md`, the knowledge rules, plausibility, payoffs, character choices and voices (`cast.md`), rarity and arrival times (`means.md`), and the audio rules in `references/audio.md`. It reports problems with line numbers.
 - **Cold reader** (`templates/cold-reader-brief.md`). It gets only the chapter and a five-line "story so far". It reports where it would zone out, what felt familiar, what it would retell, and whether it wants the next chapter.
 
 Then fix:
@@ -136,6 +142,8 @@ Then fix:
 ### 8. Record and deliver
 
 - Update `story.md`: what happened, where everyone is, who knows what, and the thread verdicts.
+- Update `cast.md`: any change in a character's priorities or voice, with the chapter number, and new characters who will come back.
+- Update `means.md`: counts, locations, losses, what was called, and what is still on its way.
 - Update `ledger.md`: the chapter shape, the hunt shapes, and any praised or signature moments not to repeat.
 - Check the chapter title against rule 27 in `references/style.md`.
 - Send the chapter to the user with the SendUserFile tool.
@@ -156,7 +164,9 @@ Follow the defaults in "How to read the user's feedback".
 - `references/feedback-and-rules.md`: the feedback record format, trait sources, and keeping the rules lean.
 - `references/kickoff.md`: the new-story questions.
 - `references/space-and-scale.md`: the sizes file, the places file, positions, and how each step uses them.
-- `templates/`: `story.md`, `feedback.md`, `ledger.md`, `timeline.md`, `writer-brief.md`, `checker-brief.md`, `cold-reader-brief.md`, `pools-example.json`.
+- `references/characters.md`: each character's goal, ranked priorities and voice, and how choices follow them.
+- `references/rarity.md`: tiers for people and means, the chain every rare arrival needs, delays, and keeping it all behind the scenes.
+- `templates/`: `story.md`, `cast.md`, `means.md`, `feedback.md`, `ledger.md`, `timeline.md`, `writer-brief.md`, `checker-brief.md`, `cold-reader-brief.md`, `pools-example.json`.
 - `scripts/roll.ps1`: the dice. Usage: `powershell -File roll.ps1 -Pools pools.json -Out rolls.md [-Seed n] [-Only key]`.
 - `scripts/check.ps1`: the checks. Usage: `powershell -File check.ps1 -Chapter <file> [-Previous <folder or files>] [-WordsPerMinute 285]`.
 

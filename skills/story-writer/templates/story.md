@@ -23,7 +23,7 @@ Updated: [date], after chapter [N]
 2.
 
 ## Characters
-For each character: who they are and what they want. Tag every trait [user], [guide] or [invented]. An [invented] trait never becomes a habit unless the user confirms it.
+For each character: who they are, what they want now, and their current state. Tag every trait [user], [guide] or [invented]. An [invented] trait never becomes a habit unless the user confirms it. Long-term goal, ranked priorities and voice live in References\cast.md.
 
 ### [Name]
 - Wants: [ ]

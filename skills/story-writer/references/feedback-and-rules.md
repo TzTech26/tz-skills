@@ -48,6 +48,8 @@ Tag every trait, habit, catchphrase, like or dislike in the character notes:
 - `[invented]`: the manager or writer made it up. It can appear once when the moment calls for it, and it never becomes a habit, running bit or catchphrase unless the user confirms it.
 - `[guide]`: from the world guide files in `<world guide folder>`. Treat it like `[user]`, but remember the guide files list what a character *can* do and tends to like. They are not checklists.
 
+A character's goal, ranked priorities and voice in `cast.md` are not habits. They decide choices and word choice, so they must stay consistent, and the main ones need the user's confirmation (see `characters.md`). A catchphrase or verbal tic inside a voice is still a habit.
+
 When something in the story would depend on an unstated trait, for example how a character reacts to children or whether he jokes during a fight, either keep it neutral or ask.
 
 ## Keeping the rules lean

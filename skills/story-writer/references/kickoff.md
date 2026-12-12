@@ -30,4 +30,5 @@ Ask these in one or two batches (AskUserQuestion takes at most four at a time). 
 9. **Plan approval.** Should the user approve each chapter plan before writing?
    - A. No, show the plan and keep going (recommended)
    - B. Yes, wait for approval
-10. **Folder name.** Use a temporary name until the story finds its shape, then propose a real one of one to five words.
+10. **Main cast.** Draft each main character's goal, ranked priorities and voice in `References/cast.md` (see `characters.md`). Show the drafts in one short batch and ask for corrections. Ask only about what you could not draft from the premise and the world source.
+11. **Folder name.** Use a temporary name until the story finds its shape, then propose a real one of one to five words.

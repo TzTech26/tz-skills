@@ -15,7 +15,9 @@ You are the checker for chapter [N] of [story]. Do not edit any file. Report pro
    - References\story.md
    - References\ledger.md
    - References\feedback.md
+   - References\cast.md and References\means.md
    - <skill folder>\references\style.md
+   - <skill folder>\references\characters.md and <skill folder>\references\rarity.md
    - the chapter logs of the earlier chapters
 
    Then report on each of these:
@@ -29,6 +31,10 @@ You are the checker for chapter [N] of [story]. Do not edit any file. Report pro
      - anything entering a building, a doorway, a vehicle or a tight space
      - a place that differs from how it was set up before (layout, distances, damage)
      - anyone jumping position or covering a distance too fast
+   - **Choices:** does every character choose by their priorities in cast.md? Flag anyone who acts against their order with no cause on the page or no cost, anyone who does only what the plot needs, and enemies or side characters who ignore their own safety or their own people for no reason.
+   - **Voice:** take ten lines from across the chapter, cover the speaker tags, and say who you think speaks each one. Report the lines you could not place. Flag lines outside a speaker's range, two characters who sound the same, accents written in spelling, and any voice that changed with no cause.
+   - **Rarity:** list every person at Skilled or higher and every means at Specialized or rarer that appears. For each, is there a chain (already here, called with the delay passed, or followed a trail)? Flag arrivals faster than the response times in means.md, convenient coincidences in either direction, unnamed people acting above ordinary, counts that don't match, and rare means used with no limits or no care.
+   - **Behind the scenes:** flag any narration that states a character's priorities, describes their voice, or explains a tier, count or rarity. Characters may mention a delay or a cost when they would really say it.
    - **Plausibility:** are there plans or traps that couldn't be explained in two sentences, or gear that doesn't fit who owns it?
    - **Tension:** what could go wrong in this chapter, and does anything actually go wrong or cost something? Does the hero's toughness match the level set in story.md and the earlier chapters? Flag both quiet weakening and sudden untouchability.
    - **Payoffs:** is anything built up and due here missing, skipped, or seen from a distance?
