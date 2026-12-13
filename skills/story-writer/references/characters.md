@@ -27,7 +27,7 @@ All of this stays behind the scenes. The prose never states a character's priori
 - Show the main characters' entries to the user before the first chapter that uses them. For an existing story, do it before its next chapter. Ask for corrections in one batch.
 - Mark anything the user has not confirmed as "manager's pick, not confirmed".
 - **A broad approval confirms the entry, not each habit in it.** When the user approves an entry as a whole, goals, priorities and voice range count as confirmed. Any line that names an act or a way of speaking the character repeats stays `[invented]` until the user names it.
-  - Why: a blanket approval turned an invented "thinks out loud" line into a confirmed trait, and the hero then talked to himself through a whole chapter.
+  - Why: a behavior the user asked for in one scene was written into a voice entry as a general trait, a blanket approval confirmed it, and the hero then talked to himself through a whole chapter. A behavior asked for in one scene stays in that scene (feedback rule 1 in SKILL.md).
 - **Voice and priorities are not habits.** A habit is a repeated act or phrase. A voice is a range of words and rhythm. Priorities are what a person picks when goals clash. Both must stay consistent, and that is why the main ones need the user's confirmation. The rule against invented habits in `feedback-and-rules.md` still applies inside a voice: no catchphrase, no verbal tic, no repeated line.
 
 ## Goal and priorities
