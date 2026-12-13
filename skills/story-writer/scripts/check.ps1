@@ -135,3 +135,22 @@ if ($Previous.Count -gt 0) {
   }
   "  (Judge these by hand: a shared stock phrase is fine; a shared image, joke or beat is a repeat.)"
 }
+
+# 6. Freshness: is the end of the chapter staler than the start?
+# Narration only. Distinct words per 1,000 and repeated 4-word phrases in the first and last thirds.
+$narrWords = Get-Words ([regex]::Replace($text, '"[^"\r\n]*"', ' '))
+if ($narrWords.Count -ge 1800) {
+  $third = [int]($narrWords.Count / 3)
+  function Get-Fresh($w) {
+    $win = [math]::Min(1000, $w.Count); $distinct = @{}
+    for ($i = 0; $i -lt $win; $i++) { $distinct[$w[$i]] = 1 }
+    $g = Get-Grams $w 4; $rep = 0; foreach ($v in $g.Values) { if ($v -ge 2) { $rep += $v - 1 } }
+    return @([math]::Round($distinct.Count * 1000 / $win), [math]::Round($rep * 1000 / $w.Count, 1))
+  }
+  $a = Get-Fresh ($narrWords.GetRange(0, $third))
+  $b = Get-Fresh ($narrWords.GetRange($narrWords.Count - $third, $third))
+  ""
+  "Freshness (narration): first third $($a[0]) distinct words per 1,000, $($a[1]) repeated 4-word phrases per 1,000"
+  "                       last third  $($b[0]) distinct words per 1,000, $($b[1]) repeated 4-word phrases per 1,000"
+  if ($b[0] -lt $a[0] - 15 -or $b[1] -gt $a[1] * 1.5 + 1) { "  <- the end is staler than the start; reread the last third for reused wording and beats" }
+}

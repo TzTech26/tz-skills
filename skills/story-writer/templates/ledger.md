@@ -7,7 +7,7 @@ For the manager and the checker only. Never paste this into a writer's brief, be
 |---|---|---|---|---|
 
 ## Firsts spent (each happens once)
-- [first carry, first sleep, first sky, reveal of X...] (ch N)
+- [the first time something happens, or a reveal] (ch N)
 
 ## Do not repeat (praised or signature beats, distinctive images and lines)
 - [beat] (ch N). Why it worked: [ ]

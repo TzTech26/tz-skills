@@ -6,7 +6,7 @@ Updated: [date], after chapter [N]
 [Two or three sentences.]
 
 ## World source
-- Guide files: [e.g. <world guide folder>: WritingRules.txt, Power.txt, Hero.txt, a creature spec file, Companion.txt]
+- Guide files: [the folder and the names of the guide files this story uses]
 - This story overrides: [guide lines that do not apply here, and why]
 
 ## Voice

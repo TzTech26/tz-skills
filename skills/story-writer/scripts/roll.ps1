@@ -4,7 +4,7 @@
 #   powershell -File roll.ps1 -Pools pools.json -Out rolls.md            (full roll sheet)
 #   powershell -File roll.ps1 -Pools pools.json -Out rolls.md -Seed 1234 (repeat a roll exactly)
 #   powershell -File roll.ps1 -Pools pools.json -Only companion_moves       (one fresh reroll of one pool, printed only)
-# Pool file format: see ..\templates\pools-example.json. Every section is optional.
+# Pool file format: see ..\templates\pools-template.json. Every section is optional.
 param(
   [Parameter(Mandatory=$true)][string]$Pools,
   [string]$Out = "",

@@ -6,7 +6,7 @@ A writing style sets how a story sounds: its pace, how much it describes, how mu
 
 - **Kickoff:** pick the style that fits the story's premise. Tell the user which one and why, in one or two sentences. Record it in `story.md` under "Writing style".
 - **A new style:** if none fits, draft a new entry in the same format and get the user's OK before using it. Add it to this file only if the user wants it kept for other stories.
-- **A chapter in another style:** a story has one main style. A chapter plan may name a different style for that chapter, with the reason (for example a quiet chapter inside a fast story). Note it in the plan you show the user.
+- **A chapter in another style:** a story has one main style. A chapter plan may name a different style for that chapter, with the reason. Note it in the plan you show the user.
 - **Writer brief:** paste only the chosen style's entry. Never the whole file.
 - **Checker:** checks the chapter against its style's entry, as patterns, not single lines.
 
@@ -44,7 +44,7 @@ For found-family chapters and chapters driven by a companion's own want.
 
 ## Mystery
 
-For investigations and "who did this" threads.
+For investigations and threads about who did something.
 
 - **Pace:** even, with steady discovery.
 - **Description:** precise about clues, plain about everything else.

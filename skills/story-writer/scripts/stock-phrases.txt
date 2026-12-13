@@ -1,0 +1,12 @@
+# Phrases that came back across many stories. One regex per line, case ignored. The writer never sees this list.
+# Grow it from corpus surveys. A hit is a note for the checker, not an automatic error.
+\bmore than (i|he|she|you|they|we) hear
+\bfelt more than heard\b
+\bfeel(s)? it more than\b
+\bwon'?t put (it )?into words\b
+\b(i|he|she) (won'?t|will not|can'?t) describe\b
+\bno words for\b
+\bsounds? (i|he|she) (won'?t|will not|don'?t want to) \w+
+\bfeel (it|them|that|the \w+) (in|through) (my|his|her|your|the) (chest|teeth|ribs|bones|ground|boots|feet)
+\b(don'?t|do not|didn'?t) know how to describe\b
+\bit takes about a second\b

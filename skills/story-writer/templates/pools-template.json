@@ -1,0 +1,25 @@
+{
+  "_note": "Every idea must fit the characters' real abilities and personalities. Pools are a quality gate. Keep total rolled items to about eight per chapter.",
+  "beats": { "min": 5, "max": 8 },
+  "actors": ["[actor 1 who can move first]", "[actor 2 who can move first]", "[actor 3 who can move first]"],
+  "beat_shapes": [
+    "[beat shape 1: a short name, then what happens in it]",
+    "[beat shape 2: a short name, then what happens in it]",
+    "[beat shape 3: a short name, then what happens in it]"
+  ],
+  "pools": {
+    "[pool_key_1]": {
+      "title": "[what this pool decides]",
+      "pick": 1,
+      "ideas": ["[idea 1 that fits the characters]", "[idea 2 that fits the characters]", "[idea 3 that fits the characters]"]
+    },
+    "[pool_key_2]": {
+      "title": "[what this pool decides]",
+      "pick": 1,
+      "ideas": ["[idea 1 that fits the characters]", "[idea 2 that fits the characters]", "[idea 3 that fits the characters]"]
+    }
+  },
+  "chances": {
+    "[chance_key]": { "title": "[what this chance decides]", "percent": 25, "yes": "[what to do on yes]", "no": "[what to do on no]" }
+  }
+}

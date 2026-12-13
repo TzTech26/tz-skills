@@ -26,6 +26,8 @@ All of this stays behind the scenes. The prose never states a character's priori
 - Draft each entry from what the user said, the world guide and canon. Tag every line `[user]`, `[guide]`, `[canon]` or `[invented]`.
 - Show the main characters' entries to the user before the first chapter that uses them. For an existing story, do it before its next chapter. Ask for corrections in one batch.
 - Mark anything the user has not confirmed as "manager's pick, not confirmed".
+- **A broad approval confirms the entry, not each habit in it.** When the user approves an entry as a whole, goals, priorities and voice range count as confirmed. Any line that names an act or a way of speaking the character repeats stays `[invented]` until the user names it.
+  - Why: a blanket approval turned an invented "thinks out loud" line into a confirmed trait, and the hero then talked to himself through a whole chapter.
 - **Voice and priorities are not habits.** A habit is a repeated act or phrase. A voice is a range of words and rhythm. Priorities are what a person picks when goals clash. Both must stay consistent, and that is why the main ones need the user's confirmation. The rule against invented habits in `feedback-and-rules.md` still applies inside a voice: no catchphrase, no verbal tic, no repeated line.
 
 ## Goal and priorities
@@ -39,7 +41,7 @@ Each entry has:
 
 ### Rules
 
-1. **Every real choice follows the order.** When a scene puts two goals against each other (who to save first, whether to stay or chase, the mission or a person, safety or pride), the character picks by their priorities. The planner names the choice and the priority that decides it in the timeline.
+1. **Every real choice follows the order.** When a scene puts two goals against each other, the character picks by their priorities. The planner names the choice and the priority that decides it in the timeline.
 2. **Breaking the order needs a cause and a cost.** A character who acts against their order needs a reason on the page: new information, a threat to a higher item, exhaustion, a promise, or fear. The choice costs them something. People who know them notice.
 3. **No two characters share an order.** If two orders match, one character is not defined yet. Clashing orders are a tension source. Use them for real disagreements between allies (see "the companions' own wants" in `craft.md`).
 4. **Enemies and side characters have priorities too.** Nobody exists only to serve the plot. Most people put their own life and their own people above an order from someone else. When their top item is threatened, they act on it: they retreat, give up, bargain, run, or turn on their side.
@@ -55,7 +57,7 @@ Each entry has as many of these as are known. Leave a line blank rather than inv
 - **Moves:** how they ask, refuse, thank, apologise, threaten and comfort.
 - **Humour:** whether they joke, about what, and how dry or loud.
 - **Under stress:** what changes in how they talk.
-- **To whom:** who they talk to differently (rank, family, strangers, enemies).
+- **To whom:** who they talk to differently.
 - **Outside their range:** words, topics or tones they would not use.
 
 ### Rules
@@ -65,7 +67,7 @@ Each entry has as many of these as are known. Leave a line blank rather than inv
 3. **No written-out accents.** Do not use phonetic spelling, dropped letters or apostrophe contractions to show an accent. Text-to-speech reads them badly. Show a dialect lightly, with word choice and grammar only.
 4. **Keep the narrator separate.** In first person, the narration is the POV character's voice. Everyone else speaks only in dialogue, in their own voice. The narration does not drift into another character's words.
 5. **The voice stays.** A voice changes only for a cause the listener saw: injury, grief, rank, age, or a change in the character.
-6. **A light tilt.** Voice tilts the words. It never breaks the ear rules: lines stay short, one question at a time (`style.md` rule 14).
+6. **A light tilt.** Voice tilts the words. It never breaks the ear rules: lines stay short, one question at a time (`style.md` rule 20).
 7. **Voice lines describe how someone talks, never a repeated act.** A gesture, a check or a count the character does again and again is a habit, even when it comes from a real skill. Write a skill as what the character can do. It shows when it changes a choice, and otherwise the narration just gives the result.
    - Why: a voice line that named an act turned a skill into a tic.
 8. **A character that cannot speak has Sounds, not a Voice.** List only the sounds the user gave or approved, and what each one is for. The narration names them as animal sounds. Words for human speech (voice, scream, yell, say) do not apply to them.
@@ -82,7 +84,7 @@ Each entry has as many of these as are known. Leave a line blank rather than inv
 Rules:
 
 1. **Nobody knows what they never learned.** A smart character notices more and guesses better. He still can't know a fact he never saw, heard or was told, and he can't read anyone's mind or know what they know.
-2. **A guess stays a guess** in his lines and thoughts until the page confirms it (`style.md` rule 30).
+2. **A guess stays a guess** in his lines and thoughts until the page confirms it (`style.md` rule 39).
 3. **Writer-only facts stay writer-only.** Facts from `means.md` or the timelines that a character does not know shape what happens around him, never what he says or thinks.
 4. **New characters get their lists when they are created.** The manager writes them before the timeline that first uses the character.
 5. **After each chapter,** move what was learned from "suspects" or "does not know" to "knows", with how.

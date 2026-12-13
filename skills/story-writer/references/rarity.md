@@ -20,7 +20,7 @@ All of this stays behind the scenes. The prose never explains tiers, counts or w
 
 ## Tiers
 
-Rate skill per field (fighting, speed, tracking, medicine, command, and so on). The best in one field is rarely the best in another.
+Rate skill separately in each field. The best in one field is rarely the best in another.
 
 **People**
 
@@ -42,7 +42,7 @@ Rate skill per field (fighting, speed, tracking, medicine, command, and so on). 
 | Rare | A few per region | Controlled by a high authority or a very rich owner. Needs a decision and a long delay. |
 | Unique | One | It is where it is. Getting it is a story of its own. |
 
-`means.md` sets the response times for each tier in this story's setting, because they depend on the setting: a city or the wild, the technology, the distances, who is in charge.
+`means.md` sets the response times for each tier in this story's setting, because they depend on the setting: its terrain, its technology, its distances and who is in charge.
 
 ## Rules
 

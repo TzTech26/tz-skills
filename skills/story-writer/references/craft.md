@@ -41,10 +41,10 @@ These also help:
 
 ### Plausibility: no outrageous traps
 
-When a story couldn't hurt the hero, the old writers reached for elaborate contraptions, like buried cables that need a person to step on one exact spot. Don't:
+When a story couldn't hurt the hero, the old writers reached for elaborate contraptions that need a person to stand in one exact spot. Don't:
 
 - A plan, trap or scheme must be **explainable in two sentences** and work with what these people would really have.
-- Bait into a room, a road or an area: fine. Exact choreography: no.
+- Luring someone into an area: fine. Exact choreography: no.
 - Plans can and should go wrong sometimes, the way real plans do.
 - A villain's gear fits who he is.
 - Rare people and rare means arrive only with a chain and after a delay. See `rarity.md`.
@@ -61,7 +61,7 @@ A thread is any open question: a mystery, a villain group, a relationship, a wan
   - **Ask the user.** You're not sure.
 - **Normal limits:**
   - A villain group or organization usually runs **3 to 5 chapters**. An organization only has so many people, so a twelve-chapter climb through one gang is too long.
-  - A mystery runs as long as it is truly hard to solve. "Where is this person" is about a chapter. "Who made the companion" can take several when information is scarce.
+  - A mystery runs as long as it is truly hard to solve. A simple search is about a chapter. A deep question can take several when information is scarce.
   - Either way, the characters must be actively working on it every chapter, not killing time.
 - **Progress counts as one of three things** (Sanderson): new information, a change in a relationship, or a change in someone. A chapter with none of the three has failed, however good its fight.
 
@@ -71,13 +71,13 @@ A thread is any open question: a mystery, a villain group, a relationship, a wan
 - **But and therefore:** events connect by "but" and "therefore", never "and then" (Tiffany Yates Martin's sagging-middle test).
 - **Outcomes vary.** Avoid a clean win every time:
   - **Yes, but:** they win, but something is lost or revealed.
-  - **No, and:** it fails and gets worse. Possible without hurting the hero: the target escapes, the secret leaks, a victim was already gone.
+  - **No, and:** it fails and gets worse. This works without hurting the hero.
   - Sometimes a clean win is right. Just not always.
 - **Something changes** in every scene. If nothing changes, cut the scene or fold it into a line.
 - **Payoffs on the page.** Anything built up gets delivered in full when it's due. Never cut a payoff to obey a rule; ask instead. A delivered payoff should plant the next want.
-- **Set-ups and clues stay quiet.** A set-up is a small detail that makes the listener think. It never says what will happen. Mix in details that don't fit the obvious guess, so the listener starts to doubt it. A smart POV character notices those details too and weighs them, but the rest of what he knows can still point him the wrong way. The prose gives the detail and his reaction, never the verdict. See `style.md`, rules 28 to 30.
+- **Set-ups and clues stay quiet.** A set-up is a small detail that makes the listener think. It never says what will happen. Mix in details that don't fit the obvious guess, so the listener starts to doubt it. A smart POV character notices those details too and weighs them, but the rest of what he knows can still point him the wrong way. The prose gives the detail and his reaction, never the verdict. See `style.md`, rules 37 to 39.
 - **Endings:** close on a new question, a decision, a reveal or a threat. A warm sleeping scene can sit inside the chapter, but it shouldn't be the final beat by habit.
-- **No recaps.** One to three sentences of reorientation at most, woven in. Never "I told him all of it" followed by the whole story again.
+- **No recaps.** One to three sentences of reorientation at most, woven in. Never retell events the listener already heard.
 
 ## Shape catalog
 
@@ -92,10 +92,10 @@ Pick each chapter's shape and each hunt's shape from these lists. Check the ledg
 - **Two places at once:** the group splits, and both halves matter.
 - **The wrong target:** the lead was wrong, or the "villain" isn't what he seemed.
 - **The companion's chapter:** a companion's own want drives it, and the hero helps or disagrees.
-- **Consequences:** the fallout of the last chapter arrives (news, witnesses, a grieving family, a rival).
-- **A place power can't solve:** a town, a ship, a crowd, a court, a funeral.
-- **The quiet chapter:** no fight, real change. A secret told, a fight between friends, a decision.
-- **Set piece:** one huge scene the whole chapter builds toward (the cathedral, the storm, the war).
+- **Consequences:** the fallout of the last chapter arrives.
+- **A place power can't solve:** a setting where force is useless or forbidden.
+- **The quiet chapter:** no fight, real change.
+- **Set piece:** one huge scene the whole chapter builds toward.
 - **Turnabout:** what they were doing all along turns out to serve someone else.
 
 ### Hunt shapes
@@ -118,8 +118,8 @@ Retire the old default template: walk in looking harmless, catch the lies by hea
 
 ## Companions and found family
 
-Bond scenes (the carrying, the sleeping, the banter) are often what a listener loves most. They stay. To keep them fresh:
+Bond scenes are often what a listener loves most. They stay. To keep them fresh:
 
-- The relationship must keep **progressing**: new trust, a new secret shared, a first disagreement, a new way of being together. The old stories closed the bond in the first chapter and then repeated it.
-- **Firsts** (first carry, first sleep, first sky) are spent once. After that, the scenes run on what's new: a change, a complication, a joke that only works now.
+- The relationship must keep **progressing**: something in it is new each time it is on the page. The old stories closed the bond in the first chapter and then repeated it.
+- **Firsts** are spent once. After that, the scenes run on what's new: a change, a complication, a joke that only works now.
 - **Disagreements are allowed when they're real.** There's no fake drama and no arguing for its own sake. Characters settle disagreements reasonably.
