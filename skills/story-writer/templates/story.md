@@ -10,7 +10,7 @@ Updated: [date], after chapter [N]
 - This story overrides: [guide lines that do not apply here, and why]
 
 ## Voice
-[POV, tense, narrator. Chapter length: 25 to 45 minutes, aim 35, about 10,000 words.]
+[POV, tense, narrator. Book type: long serial or short book. Chapter length: [minutes and words from SKILL.md, Length].]
 
 ## Writing style
 [Main style from `<skill folder>\references\writing-styles.md`, and why it fits. Chapters in another style: ch N, style, reason.]

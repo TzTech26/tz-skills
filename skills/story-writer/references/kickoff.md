@@ -5,7 +5,7 @@ Ask these in one or two batches (AskUserQuestion takes at most four at a time). 
 1. **Premise.** What happens, who is in it, and where and when it is set. Restate it in two sentences and ask whether that's right.
 2. **World source.** Which guide files apply, or the story's own bible. Note any guide lines that this story overrides.
 3. **POV and tense.** Recommend the contract that fits the premise and explain why in one line. The contracts and what each can know are in `pov.md` section 1. For second person, also ask who "you" is.
-4. **Chapter length.** The default is 25 to 45 minutes, aiming for 35 (about 10,000 words). Ask whether the user's listening speed has changed.
+4. **Book type and chapter length.** A. Long serial: 25 to 45 minutes a chapter, aiming for 35 (about 10,000 words). B. Short book: 2 to 4 chapters of 15 to 25 minutes, aiming for 20 (about 5,700 words). Recommend by how much plot the premise holds. Ask whether the user's listening speed has changed.
 5. **How hurtable is the hero in this story?** Never assume it from another story.
    - A. Near-invincible
    - B. Tough but can be badly hurt, with close calls
@@ -13,7 +13,7 @@ Ask these in one or two batches (AskUserQuestion takes at most four at a time). 
 
    He doesn't die unless the story says so; ask if this story is different.
 6. **Strength of every major power or creature.** For the hero and each major creature or powered character, set what ordinary weapons do to them, how fast and agile they are, and what can really hurt them. Propose levels from the premise. Where the user made something fantastic, propose it at full strength and say so.
-   - Why: a creature made to kill was hurt by rifles, and a fast hero was hit too easily, because nobody set their limits and the plan trimmed them toward realism.
+   - Why: when nobody set these limits, plans trimmed powerful characters toward realism and let ordinary harm land on them too easily.
 7. **Realism split.** Ask which parts are fantastic (powers, creatures, gear) and which follow the real world. Research grounds the real-world parts. The fantastic parts follow the user's spec and are never trimmed toward real-world limits without asking.
 8. **Where else tension comes from.** Pick any of four:
    - A. people he cares about

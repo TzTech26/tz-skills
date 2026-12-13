@@ -23,7 +23,7 @@ You are the checker for chapter [N] of [story]. Do not edit any file. Report pro
    Then report on each of these:
    - **New:** what does the listener get for the first time in this chapter? If little, say which scenes run on old beats.
    - **Repeats:** any beat, image, joke, reaction, kill shape, sleeping arrangement, argument or line that echoes the ledger, beats-used.md or an earlier chapter. Name the earlier instance.
-   - **Shape:** does any chapter or hunt shape match one of the last three in the ledger, or follow the retired default template in craft.md?
+   - **Shape:** does any chapter or hunt shape match one of the last three in the ledger, or follow a fixed sequence of beats the ledger or beats-used.md shows repeating (see craft.md, Hunt shapes)?
    - **Feedback applied too broadly:** is something the user asked for once now showing up again, or something they praised being repeated? Is a correction overcorrected into a ban?
    - **Invented habits:** does any [invented] trait recur, or is any new habit forming? Does a skill show up as a repeated act when it changes no choice?
    - **Tags:** check every [user] tag in cast.md and sizes.md against the user's own words. Report any tag with no source.

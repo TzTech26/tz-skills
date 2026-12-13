@@ -7,6 +7,7 @@ param(
   [Parameter(Mandatory=$true)][string]$Chapter,
   [string[]]$Previous = @(),
   [int]$WordsPerMinute = 285,
+  [ValidateSet("serial","short")][string]$Book = "serial",
   [int]$NGram = 5,
   [switch]$StrictHyphens
 )
@@ -40,7 +41,7 @@ function Get-Grams($words, [int]$n) {
 $words = Get-Words $text
 $wc = $words.Count
 "== $([IO.Path]::GetFileName($chapPath))"
-"Words: $wc   Minutes at $WordsPerMinute wpm: $([math]::Round($wc / $WordsPerMinute, 1))   (target 25 to 45, aim 35)"
+"Words: $wc   Minutes at $WordsPerMinute wpm: $([math]::Round($wc / $WordsPerMinute, 1))   (target $(if ($Book -eq "short") { "15 to 25, aim 20" } else { "25 to 45, aim 35" }))"
 ""
 
 # 1. Symbols the voice reads badly

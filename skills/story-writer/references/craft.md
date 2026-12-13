@@ -114,7 +114,7 @@ Change these, not just the death:
   - a victim had to be saved first
 - **Who leads:** the hero, a companion, a side character, or the victim.
 
-Retire the old default template: walk in looking harmless, catch the lies by heartbeat, throw the target's words back at him, he begs or prays, a gory death, then sleep. Use pieces of it rarely and never as a set.
+Retire any default template: a fixed sequence of beats that the ledger or beats-used.md shows across several hunts or stories. Use pieces of it rarely and never as a set.
 
 ## Companions and found family
 

@@ -36,7 +36,7 @@ The user listens to the stories rather than reading them. Listeners can't glance
 - Plan each chapter as three or four segments of about ten to fifteen minutes. Each segment should end on an open question.
 - Recap at most one to three sentences, woven into the action. Never retell events the listener already heard.
 - Keep time linear. Flashbacks are speed bumps by ear; if one is needed, make it short and clearly signalled.
-- **Length:** the default target is 25 to 45 minutes, aiming for about 35, which works out to about 7,000 to 13,000 words, aiming for about 10,000. That uses a measure of 10,000 words to about 35 minutes, roughly 285 words a minute. If the user says their speed changed, recalculate.
+- **Length:** set per story in `story.md`. A long serial runs 25 to 45 minutes a chapter (about 7,000 to 13,000 words). A short book runs 15 to 25 minutes a chapter (about 4,300 to 7,100 words). That uses a measure of 10,000 words to about 35 minutes, roughly 285 words a minute. If the user says their speed changed, recalculate.
 
 ## Fights by ear
 

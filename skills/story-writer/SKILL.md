@@ -107,7 +107,9 @@ Use `references/craft.md`. Every chapter plan must answer:
 - **Knowledge:** before the timelines, set what each character knows (and how), suspects (and what it rests on) and does not know, in `story.md`. Set the same three lists for a new character when you create it. Nobody knows a fact they never saw, heard or were told, however smart they are. See "What they know" in `references/characters.md`.
 - **Means and rarity:** list every Skilled-or-higher person and every Specialized-or-rarer means in play, with its chain: why it is here now, who called it, and how long it took. Unnamed people are ordinary. Nothing rare turns up by coincidence, in either direction. Money and rank shorten a wait but never remove it. If the plot needs a convenient arrival, change the plan. See `references/rarity.md`.
 - **Plausibility:** plans and traps must be simple enough to explain in two sentences. Luring someone into an area is fine. Precision contraptions that need people to stand in an exact spot are not. Plans can go wrong, and that's good. List every lucky break that helps the hero. One or two in a chapter is fine; past that, something goes wrong or costs him (see `references/craft.md`).
-- **Length:** the default target is 25 to 45 minutes of listening, aiming for about 35. At about 285 words a minute (10,000 words is about 35 minutes), that's about 7,000 to 13,000 words, aiming for about 10,000.
+- **Length:** set at kickoff, recorded in `story.md`, at about 285 words a minute:
+  - **Long serial** (the default): 25 to 45 minutes a chapter, aiming for about 35. About 7,000 to 13,000 words, aiming for about 10,000.
+  - **Short book:** 2 to 4 chapters of 15 to 25 minutes each, aiming for about 20. About 4,300 to 7,100 words, aiming for about 5,700. The whole plot is set in advance, so threads close inside the book except the hook into the next one.
   - Budget the words by scene, and put most of them in the scenes a listener would retell.
   - Travel, meals, setup and recaps get a few lines each.
   - If a chapter needs more room than the range allows, ask whether to split it.
@@ -192,7 +194,7 @@ Follow the defaults in "How to read the user's feedback".
 - `references/rarity.md`: tiers for people and means, the chain every rare arrival needs, delays, and keeping it all behind the scenes.
 - `templates/`: `story.md`, `cast.md`, `means.md`, `feedback.md`, `ledger.md`, `timeline.md`, `writer-brief.md`, `checker-brief.md`, `cold-reader-brief.md`, `pools-template.json`.
 - `scripts/roll.ps1`: the dice. Usage: `powershell -File roll.ps1 -Pools pools.json -Out rolls.md [-Seed n] [-Only key]`.
-- `scripts/check.ps1`: the checks. Usage: `powershell -NoProfile -ExecutionPolicy Bypass -File check.ps1 -Chapter <file> [-Previous <folder or files>] [-WordsPerMinute 285]`.
+- `scripts/check.ps1`: the checks. Usage: `powershell -NoProfile -ExecutionPolicy Bypass -File check.ps1 -Chapter <file> [-Previous <folder or files>] [-WordsPerMinute 285] [-Book serial|short]`.
 - `scripts/pov-check.ps1`: POV, flow and pattern checks. Usage: `powershell -NoProfile -ExecutionPolicy Bypass -File pov-check.ps1 -Chapter <file> -Pov first|second|third [-Tense present|past] [-PovCharacter <name>] [-Previous <folder or files>]`.
 - `scripts/stock-phrases.txt`: phrases that recur across stories, one pattern per line. The checker reads it; the writer never does. Add to it when a survey or the user finds another.
 - `scripts/numbers.ps1`: counts chosen numbers across a folder of stories, to spot favorites. Usage: `powershell -NoProfile -ExecutionPolicy Bypass -File numbers.ps1 -Path <stories folder>`.

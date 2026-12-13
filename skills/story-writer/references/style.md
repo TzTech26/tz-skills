@@ -38,7 +38,7 @@ The rules describe a fault to reduce, not a word to ban. One instance that does 
 16. **Every noun a listener knows.** Name objects with words most listeners know at once. A trade or slang term gets a plain description the first time, or a plain word instead. Planner labels (letters, numbers, coordinates, map names) never reach the prose.
    - Why: a planner's map label leaked into a chapter as a repeated noun the listener had to look up.
 17. **Explain gear once.** A vehicle mode, a weapon setting or a tool's trick is explained the first time it matters. After that, the prose shows its effect and drops the label.
-   - Why: the same mode name was repeated every time the car moved.
+   - Why: a gear label repeated on every use became a refrain.
 18. **Stop when the picture is complete.** A description ends when the listener has what the scene needs. A line whose only job is to set up a later beat is a blatant set-up (rule 38), even inside a good description.
 19. **Chosen numbers fit the moment.** Distances, counts, times and amounts that the writer invents come from the situation and the character. A character estimating uses round numbers. A character measuring uses exact ones. Not every number needs "about" in front of it: hedge only when the character is truly unsure. No number, amount or code becomes a favorite: the checker compares chosen numbers across chapters and stories.
    - Why: the user noticed some numbers coming up again and again.
@@ -62,14 +62,14 @@ The rules describe a fault to reduce, not a word to ban. One instance that does 
 27. **Everyone acts at once.** Trained enemies attack together. Nobody waits in line or stands watching. Every body and object moves from somewhere to somewhere, and the damage shows.
     - Why: the user's biggest complaint was fights that follow one person at a time while the others wait.
 28. **Nobody freezes for a reveal.** A character with power who is present when danger starts acts by their priorities: they move, protect, flee, attack or hunt. No one stands still so that another character's power can be shown.
-    - Why: a creature stood and watched while the hero was shot, because the plan needed a witness.
+    - Why: plans froze powerful characters in place so they could witness a reveal, and it made them look weak.
 29. **Fighters react at once.** A grab, a cling or a drain is answered within one exchange.
 30. **Jokes go in the talk, not in the attacks.** Serious fighters fight seriously, unless the story is a comedy.
 31. **Riders are not stuck.** People on a big creature's back jump down and fight with their own hands and tools when the fight calls for it.
 32. **Powers are used in varied, active ways.** A power attacks, traps, moves people and reshapes the ground. A shield in front of an ally is the weakest use and must not be the default.
 33. **One move among many.** A signature move is one tool. It is not used move after move.
 34. **Strengths are never undersold.** The hero's defining traits and every major creature's strengths show at their full level. Speed means he is never slow to read a fight. Agility means a big body turns and strikes fast. Toughness means ordinary weapons do little. A hit that lands has to get past these on the page.
-    - Why: the hero was shot too easily for someone fast and careful, and a creature built to kill was hurt by rifle rounds.
+    - Why: plans let ordinary harm land on characters whose abilities should have stopped it.
 35. **Fewer fighters is an option.** A fight with two or three people can be stronger than a crowd.
 
 ## Chapter titles
