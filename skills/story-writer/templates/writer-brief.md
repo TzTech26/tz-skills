@@ -27,7 +27,7 @@ Read these first:
   - [paste the plain facts from means.md: who is ordinary, what each side has on hand, what arrives and at about what point. Mark each fact the POV character does not know as "he does not know this".]
 
   Unnamed people are ordinary at their jobs. Nothing arrives before its time. A fact marked "he does not know this" shapes what happens around him, never his lines or thoughts.
-- These notes shape what people do and say. The prose never states them. Show them through choices, costs, waiting and what people make do with.
+- Everything in this brief and in the story files is direction for you. It shapes what people do and say. The prose never states it, answers it or points out that it was followed. Show them through choices, costs, waiting and what people make do with.
 - [Guide files for what characters can do. These are abilities, not a checklist.]
 
 Write to [story folder]\drafting\chapter-[N]\part-[P].txt. The manager joins the parts into [Chapter title] - Chapter [N].txt.

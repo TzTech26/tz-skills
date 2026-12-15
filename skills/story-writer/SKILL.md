@@ -41,6 +41,8 @@ The old pipeline's worst failures came from reading feedback too literally or to
 5. **An example is not a request.** When the user explains a problem with an example, the example only illustrates the point. Never write the example into the story or the skill, and never treat its opposite as an order. If you can't tell whether they're describing something they want, ask.
 6. **Write down the purpose with every rule.** A rule without its reason gets over-applied.
 7. **Record every piece of feedback** in `References/feedback.md`, using the format in `references/feedback-and-rules.md`: what the user said, what you understood, why, scope, how often, and when it expires.
+8. **Directions shape the story. They are not lines in it.** Most of what the user says about a story is meant for whoever plans and writes it: what to aim for, what to avoid, who these people are, why something happens. It shows in what happens on the page. Nobody in the story says it, and the narration does not mention it, hint that it was considered or point out that something was avoided. The same goes for a correction: the fix is better writing, never an added sentence that answers the complaint. Put a direction into words only when the user asks for it in the text, or when a character would say it anyway.
+   - Why: good chapters kept getting an extra line that repeated a note the user had made about the writing.
 
 ## The pipeline
 
