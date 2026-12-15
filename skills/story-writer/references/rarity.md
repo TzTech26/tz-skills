@@ -85,7 +85,7 @@ Rate skill separately in each field. The best in one field is rarely the best in
 
   Tag every line `[user]`, `[guide]`, `[canon]` or `[invented]`. Ask the user only about facts a scene depends on that nobody has given.
 - **Plan:** for each scene, list every Skilled-or-higher person and every Specialized-or-rarer means in play, with its chain. If the plot needs a convenient arrival, change the plan: make the arrival slower, the means weaker, or have the people make do.
-- **Timeline:** the "Means in play" section of `templates/timeline.md`.
+- **Scene plan:** it says how anything rare got there.
 - **Writer brief:** only the plain facts for this chapter (who is ordinary, what each side has on hand, what arrives and at about what point). Never the tiers or the counts.
 - **Checker:** checks every rare arrival against its chain and the response times, and flags narration that exposes the system.
 - **After the chapter:** update counts, locations, damage, what was called, and what is still on its way.

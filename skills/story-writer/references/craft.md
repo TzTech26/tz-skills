@@ -55,6 +55,10 @@ When a story couldn't hurt the hero, the old writers reached for elaborate contr
 - **Abilities come first.** Before a scene traps, slows or worries someone, consider what they could already do about it. If an ability they have solves the problem, let them use it, or build a different problem.
 - **Worries are the size of the real risk.** A consequence only carries tension if it can really happen. A secret is at risk when someone who learns it could walk away with it. A smart character sees when it isn't, and stops worrying about it.
 - **Evidence has a history.** Anything found in a place says something about who was there, how recently and why. Work that history out, then check that it agrees with the timeline and with what sensible people there would have done.
+- **Work out who would win before writing it.** When one person tries to make another do something, set what each can really do, including what they would do to stop it. Being light does not make a strong person easy to move: balance, footing and strength all count. If the stronger one loses, he chose to, and the listener knows why.
+- **Never add an obstacle to switch an ability off.** If a device, a noise or a condition is there only so that an ability fails, the plan is wrong. Let the ability work, and find the scene in what it leaves open.
+- **Mistakes fit the person.** A capable person gets the hard part wrong, or does not think of something. They do not fail at a simple thing they were plainly doing with care.
+  - Why these three: a strong hero was pushed over by ordinary men, a background noise was invented to block good hearing, and two careful people missed something in plain sight.
 
 ## Threads: what keeps a story moving
 
@@ -85,42 +89,15 @@ A thread is any open question: a mystery, a villain group, a relationship, a wan
 - **Endings:** close on a new question, a decision, a reveal or a threat. A warm sleeping scene can sit inside the chapter, but it shouldn't be the final beat by habit.
 - **No recaps.** One to three sentences of reorientation at most, woven in. Never retell events the listener already heard.
 
-## Shape catalog
+## Shape
 
-Pick each chapter's shape and each hunt's shape from these lists. Check the ledger and don't reuse a shape from the last three chapters. These are starting points; invent new ones freely.
+A chapter takes its shape from what the people in it want and what is in their way. Work it out from them each time. Do not choose it from a list.
 
-### Chapter shapes
+- Why: a list of shapes to pick from turned chapters into versions of the list.
 
-- **Race the clock:** something happens at a set time and they must get there or stop it.
-- **Rescue first:** the goal is getting someone out alive; killing is secondary or forbidden.
-- **Hunted:** someone is tracking them for once. Who are they, and what do they know?
-- **Hide in plain sight:** they must pass among people without being noticed, and something keeps threatening that.
-- **Two places at once:** the group splits, and both halves matter.
-- **The wrong target:** the lead was wrong, or the "villain" isn't what he seemed.
-- **The companion's chapter:** a companion's own want drives it, and the hero helps or disagrees.
-- **Consequences:** the fallout of the last chapter arrives.
-- **A place power can't solve:** a setting where force is useless or forbidden.
-- **The quiet chapter:** no fight, real change.
-- **Set piece:** one huge scene the whole chapter builds toward.
-- **Turnabout:** what they were doing all along turns out to serve someone else.
+Afterward, compare it with the last three chapters in the ledger. If it moves the same way as one of them, with different people in the same places, plan it again. The same goes for each hunt: change how it comes about, who it is about, how it goes and how it ends, and not only the death.
 
-### Hunt shapes
-
-Change these, not just the death:
-
-- **Approach:** walk in openly, slip in unseen, bait them out, they come to us, ambush on the road, catch them mid-crime, a target who's expecting it.
-- **Target:** one person, a pair, a crew, a boss with guards, an organization's one weak link, someone sympathetic who still did it.
-- **Pace:** all at once, one at a time, a chase, a standoff with talk first, a long wait cut short.
-- **Outcome:**
-  - one gets away
-  - the target is spared for a reason
-  - the target is handed to someone else
-  - the hunt is abandoned for something more urgent
-  - the kill goes off-plan
-  - a victim had to be saved first
-- **Who leads:** the hero, a companion, a side character, or the victim.
-
-Retire any default template: a fixed sequence of beats that the ledger or beats-used.md shows across several hunts or stories. Use pieces of it rarely and never as a set.
+A fixed sequence of beats that shows up across several hunts or stories has become a template. Drop it.
 
 ## Companions and found family
 

@@ -62,3 +62,6 @@ When something in the story would depend on an unstated trait, either keep it ne
 - **Every few chapters,** reread the live rules with the user's recent feedback in mind and prune them. Ask the user before dropping a rule they set themselves.
 - **A rule needs its purpose next to it.** Without the purpose, writers apply it too literally.
 - **Story notes stay in the story's folder.** Don't save story, character or writing-preference details to Claude's memory.
+- **Rules carry a reason, never an example.** A rule in this skill says what goes wrong and why it matters. It does not quote the line that went wrong or offer a better one. Why: examples get copied into stories.
+- **Nothing on the writing side is a form.** Plans and briefs are written fresh. Lists are for checking work that already exists, and for keeping records. Why: a form gets filled in, and the chapter reads like the form.
+- **Fix a character mistake in the character notes.** A wrong detail about one person is not a writing rule and never goes into the skill.

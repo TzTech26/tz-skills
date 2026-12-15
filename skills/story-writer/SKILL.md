@@ -76,7 +76,13 @@ Read these, in this order:
 
 ### 3. Plan the chapter
 
-Use `references/craft.md`. Every chapter plan must answer:
+Use `references/craft.md`.
+
+**Find the chapter first.** Think about the people: where they were left, what each of them wants now, what they can really do, and what they would do next. Follow that until something happens that you did not expect and want to hear. Write it down in plain prose, in any order. There is no form.
+
+- Why: a plan built by answering a list came out as the same chapter with new names.
+
+**Check the plan.** Only when there is a plan, read it against the points below. They find what is wrong with it. They are not a list of things to put in, and most of them will have nothing to say about a given chapter.
 
 - **New:** what does the listener get in this chapter for the first time? Name one or two things. If the answer is nothing, change the plan before anything else.
   - Why: later chapters ran on the same beats as earlier ones and got staler, chapter after chapter.
@@ -95,9 +101,7 @@ Use `references/craft.md`. Every chapter plan must answer:
   - **Ask the user:** you're unsure.
 
   Normal span for a villain group is 3 to 5 chapters. A mystery runs as long as it is genuinely hard to solve: a simple search is about a chapter, a deep question with scarce information can take several. Either way, every chapter must do real work on it, never filler. Before a big thread closes, a new question must already be open.
-- **Shape:** pick the chapter's shape and each hunt's shape from the catalog in `references/craft.md`, never one used in the last three chapters (check the ledger).
-  - Brainstorm three different shapes for the chapter, drop the most predictable one, then pick.
-  - Hunts change shape, not just the death.
+- **Shape:** it comes from what these people want. Compare it with the last three chapters in the ledger, and plan again if it moves the same way as one of them. See `references/craft.md`.
 - **Style:** use the story's writing style from `story.md`. A chapter may use another style from `references/writing-styles.md` when it fits better; name it and the reason in the plan.
 - **Payoffs:** anything built up and due this chapter happens on the page, in full. Never seen from a long way off, and never cut to obey a rule. If a rule blocks a payoff, ask the user. A payoff is an event or a choice. Bringing back an earlier line is not a payoff by itself (`references/style.md` rule 40).
 - **Strengths:** every powered character and creature present shows its strengths at the level set in `story.md`. Nobody freezes to witness a reveal. If the plan needs someone to stand still, give them a reason from their priorities, or change the plan.
@@ -129,22 +133,18 @@ For fights and set pieces, this random method adds real variety, because an AI c
 - Use each rolled item once, in a way that fits. Reroll an item only if it breaks an established fact, and write down why.
 - Cap a chapter at about eight rolled items, so the chapter doesn't turn into a checklist.
 
-### 5. Timelines
+### 5. Scene plans
 
-A planner subagent writes `drafting/chapter-N/scene-K-timeline.md` for each scene, using `templates/timeline.md`:
+A planner subagent writes a short plain note for each scene (other files also call it a timeline), following `templates/timeline.md`, and saves it as `drafting/chapter-N/scene-K-timeline.md`. It says what happens and why. It has no set sections.
 
-- **Fights and busy scenes:** time-stamped beats, with one line under each beat for every character on the field plus the ground. This forces simultaneous action instead of turn-taking.
-- **Quiet scenes:** a short beat list.
-- **Every timeline also has:** the scene's problem, what the listener gets for the first time, what each character knows, suspects and does not know at the start, the clues the POV character notices and how he weighs them, set-ups and pay-offs due in this scene, lucky breaks, the choices and the priority that decides each one, strengths in play, the means in play with their chains, positions at the end, damage, and a short Talk section.
-- **A timeline plans, it does not draft.** Keep it under about half the scene's target words. The Talk section gives what the talk must do, how its rhythm changes, and at most five key lines as intent, not wording. No Talk section when the POV character is alone or with characters who cannot speak: their thinking goes in the beats as narration.
-  - Why: timelines ran longer than the chapters and scripted nearly every spoken line, so the prose copied them, and a hero alone got dozens of lines spoken to himself.
-- Map labels, letters and coordinates are for planning only. Name every object in plain words.
-- The planner follows `references/pov.md` and the dialogue and fight sections of `references/style.md`.
-- Read every timeline in full yourself, and fix continuity against `story.md` before writing starts.
+- It stays under half the length of the scene, and it does not write the talk.
+  - Why: plans ran longer than the chapters and scripted nearly every spoken line, so the prose copied them.
+- In fights and crowded scenes it works out what everyone does at the same time.
+- Read every plan in full yourself. Fix continuity against `story.md`, and hold the plan against "Check the plan" in step 3, before writing starts.
 
 ### 6. Write
 
-Brief a fresh writer subagent for each part of the chapter (one scene, or two short scenes), using `templates/writer-brief.md`. Run them in order: each part reads the end of the part before it, so the voice carries over. Join the parts into the chapter file yourself, and smooth the seams.
+Brief a fresh writer subagent for each part of the chapter (one scene, or two short scenes), written new for that part as `templates/writer-brief.md` describes. Run them in order: each part reads the end of the part before it, so the voice carries over. Join the parts into the chapter file yourself, and smooth the seams.
 
 - Why: one writer for a whole chapter copies its own recent wording. Measured across fourteen stories, each chapter got staler from start to end, and later chapters started staler than earlier ones.
 - **Budget:** everything the writer reads counts against one limit of about 2,500 words of instructions and notes, plus the timelines. Side files count too.
@@ -155,14 +155,14 @@ Brief a fresh writer subagent for each part of the chapter (one scene, or two sh
 
 Run two separate subagents in parallel:
 
-- **Checker** (`templates/checker-brief.md`). It runs `scripts/check.ps1`, which covers banned characters, word count, minutes, phrases repeated from earlier chapters and within the chapter, and whether the end of the chapter is staler than the start. It also runs `scripts/pov-check.ps1`, which covers self-talk, repeating paragraph shapes, question runs, filter and reasoning words, tense drift, scene openers, planner labels, stock phrases and chosen numbers. It then reads the whole chapter against the ledger, `feedback.md`, the knowledge rules, plausibility, payoffs, character choices and voices (`cast.md`), rarity and arrival times (`means.md`), and the audio rules in `references/audio.md`. It reports problems with line numbers.
+- **Checker** (`templates/checker-brief.md`). It also runs `scripts/talk-check.ps1`, which lists objects that act as if they think, body fillers and who does them, long stretches of thinking after a spoken question, props that keep coming back, and how many comparisons there are. It runs `scripts/check.ps1`, which covers banned characters, word count, minutes, phrases repeated from earlier chapters and within the chapter, and whether the end of the chapter is staler than the start. It also runs `scripts/pov-check.ps1`, which covers self-talk, repeating paragraph shapes, question runs, filter and reasoning words, tense drift, scene openers, planner labels, stock phrases and chosen numbers. It then reads the whole chapter against the ledger, `feedback.md`, the knowledge rules, plausibility, payoffs, character choices and voices (`cast.md`), rarity and arrival times (`means.md`), and the audio rules in `references/audio.md`. It reports problems with line numbers.
 - **Cold reader** (`templates/cold-reader-brief.md`). It gets only the chapter and a five-line "story so far". It reports where it would zone out, what felt familiar, what it would retell, and whether it wants the next chapter.
 
 Then fix:
 
 - Make small exact edits, or send whole scenes back to the writer.
 - Allow two fix rounds at most, then decide.
-- Read the final chapter yourself, in full and in order.
+- Read the final chapter yourself, in full and in order. Stop at every line nobody would really say, and say it the way a person would. A script cannot find these.
 
 ### 8. Record and deliver
 
@@ -185,7 +185,7 @@ Follow the defaults in "How to read the user's feedback".
 
 ## Files in this skill
 
-- `references/craft.md`: tension and how hurtable the hero is, threads, the shape catalog, payoffs, endings and plausibility.
+- `references/craft.md`: tension and how hurtable the hero is, threads, shape, payoffs, endings and plausibility.
 - `references/style.md`: how the prose should sound (narration, dialogue, fights, chapter titles). The checker and planner read it; the writer gets only the short version in the writer brief.
 - `references/pov.md`: POV contracts, thought versus self-talk versus speech, reasoning on the page, flow between thoughts, dialogue rhythm, remembered lines and tense.
 - `references/audio.md`: writing for the ear, Speechify versus ElevenLabs, and formatting.
@@ -199,6 +199,7 @@ Follow the defaults in "How to read the user's feedback".
 - `scripts/roll.ps1`: the dice. Usage: `powershell -File roll.ps1 -Pools pools.json -Out rolls.md [-Seed n] [-Only key]`.
 - `scripts/check.ps1`: the checks. Usage: `powershell -NoProfile -ExecutionPolicy Bypass -File check.ps1 -Chapter <file> [-Previous <folder or files>] [-WordsPerMinute 285] [-Book serial|short]`.
 - `scripts/pov-check.ps1`: POV, flow and pattern checks. Usage: `powershell -NoProfile -ExecutionPolicy Bypass -File pov-check.ps1 -Chapter <file> -Pov first|second|third [-Tense present|past] [-PovCharacter <name>] [-Previous <folder or files>]`.
+- `scripts/talk-check.ps1`: lists likely spots for style rules 44 to 48, with line numbers. Usage: `powershell -NoProfile -ExecutionPolicy Bypass -File talk-check.ps1 -Chapter <file> [-Names "<name>,<name>"] [-Narrator <name>]`. It finds places to look. A person decides.
 - `scripts/stock-phrases.txt`: phrases that recur across stories, one pattern per line. The checker reads it; the writer never does. Add to it when a survey or the user finds another.
 - `scripts/numbers.ps1`: counts chosen numbers across a folder of stories, to spot favorites. Usage: `powershell -NoProfile -ExecutionPolicy Bypass -File numbers.ps1 -Path <stories folder>`.
 

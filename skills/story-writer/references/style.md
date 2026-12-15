@@ -94,3 +94,18 @@ The rules describe a fault to reduce, not a word to ban. One instance that does 
     - Why: one word for how a creature sped up came back every time it moved.
 43. **Violence is clear at every level.** The level in `story.md` sets how much detail there is. When violence is on the page, the listener knows who did what, to whom, and what it did to them. Skipping from the attack to the silence after it is a gap, not restraint. At the graphic level, stay on the moment and describe the damage. A vague sound is never a stand-in for what happened (rule 14).
     - Why: a whole book of deaths was told as a movement and then someone being gone.
+
+## Sounding like a person
+
+44. **Say it the way people say it.** Every line of talk, and every line from a first-person narrator, is something a real person would say without planning it. Test it aloud. When an ordinary phrasing and a clever or clipped one both fit, the ordinary one wins. Check the small words most, because they go wrong most: whose thing it is, whether the listener has heard of it yet, and the plain verb for what someone did. A character with their own way of talking keeps it.
+    - Why: lines that were correct and neat still sounded like nobody the user knows.
+45. **Things do not have minds.** An object, a place or the weather does not want, decide, intend or refuse. Once in a while a comparison like that is funny or exact, and then it stays. As a default way to liven up a sentence it is padding.
+    - Why: it came back all through a chapter and made plain actions hard to picture.
+46. **A small action is told once.** Say what the person did and go on. Do not add a complication or a flourish unless it changes something.
+    - Why: good small details kept getting one extra clause that spoiled them.
+47. **Reactions are quick.** When something lands, the narrator gets a line or two, and then someone speaks or acts. Never stop the scene to walk through what it means, above all when a question is waiting for its answer.
+    - Why: a spoken question was followed by two paragraphs of thinking that told the listener nothing new.
+48. **Small movements come from the moment.** What a person does with their hands comes from how they feel or what they are doing. Do not reach for a bodily complaint to fill a pause, and do not give two people the same filler. It makes them one person.
+    - Why: both leads kept doing the same small thing, and the narrator started to read as his friend.
+49. **Physical action is easy to follow.** The listener can say who did what to whom and how each one ended up. If it takes several corrections to keep everyone in place, the action is too complicated. Make it simpler before describing it better.
+    - Why: a short struggle became so tangled that the listener lost track of it.

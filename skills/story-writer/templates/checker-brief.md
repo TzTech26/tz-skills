@@ -6,9 +6,10 @@ Send this to a separate subagent from the writer. The checker is read-only. It r
 
 You are the checker for chapter [N] of [story]. Do not edit any file. Report problems with line numbers.
 
-1. Run both scripts (counts are notes to judge by ear, not errors by themselves):
+1. Run the three scripts (counts are notes to judge by ear, not errors by themselves):
    - `powershell -NoProfile -ExecutionPolicy Bypass -File "<skill folder>\scripts\check.ps1" -Chapter "<chapter file>" -Previous "<story folder>"`
    - `powershell -NoProfile -ExecutionPolicy Bypass -File "<skill folder>\scripts\pov-check.ps1" -Chapter "<chapter file>" -Pov [first|second|third] -Tense [present|past] -Previous "<stories folder>"`
+   - `powershell -NoProfile -ExecutionPolicy Bypass -File "<skill folder>\scripts\talk-check.ps1" -Chapter "<chapter file>" -Names "[names]" -Narrator "[name]"`
 
    Report every format hit, the minutes estimate, the freshness result, repeated phrases worth fixing, stock phrases, planner labels, clock-time scene openers, repeating paragraph shapes, question runs, the self-talk share and chosen numbers that recur across stories.
 
@@ -52,6 +53,9 @@ You are the checker for chapter [N] of [story]. Do not edit any file. Report pro
    - **Payoffs:** is anything built up and due here missing, skipped, or seen from a distance? Is any payoff only a repeated line?
    - **Threads:** does the chapter make real progress on an open thread? Is a thread past its normal span without new moves?
    - **Style:** check every rule in style.md by its number. Report patterns, not single harmless uses.
+   - **Sounds like a person:** read every line of talk as if you had to say it to someone. List the ones nobody would say that way, and the narration that sounds written instead of told (style.md rules 44 to 48).
+   - **Who would win:** in every physical contest, do the people use what they have? Is anything in the scene only there to make an ability fail? Is any mistake too simple for the person who made it?
+   - **Easy to follow:** can you say where everyone ended up after each piece of action? (style.md rule 49)
    - **Ear:** unclear speakers, scenes that open with no orientation or always the same way, recaps, plot facts hidden in one clause, sentences too long to follow, and gear labels repeated after their first explanation.
    - **Freshness:** compare the last third of the chapter with the first. Name reused wording and beats in the last third.
    - **Length:** padding (travel, routine, repeated plans, descriptions that run past the picture). Name what could be cut.

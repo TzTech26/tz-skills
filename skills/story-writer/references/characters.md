@@ -41,7 +41,7 @@ Each entry has:
 
 ### Rules
 
-1. **Every real choice follows the order.** When a scene puts two goals against each other, the character picks by their priorities. The planner names the choice and the priority that decides it in the timeline.
+1. **Every real choice follows the order.** When a scene puts two goals against each other, the character picks by their priorities. The planner knows which priority decides it.
 2. **Breaking the order needs a cause and a cost.** A character who acts against their order needs a reason on the page: new information, a threat to a higher item, exhaustion, a promise, or fear. The choice costs them something. People who know them notice.
 3. **No two characters share an order.** If two orders match, one character is not defined yet. Clashing orders are a tension source. Use them for real disagreements between allies (see "the companions' own wants" in `craft.md`).
 4. **Enemies and side characters have priorities too.** Nobody exists only to serve the plot. Most people put their own life and their own people above an order from someone else. When their top item is threatened, they act on it: they retreat, give up, bargain, run, or turn on their side.
@@ -103,7 +103,7 @@ Rules:
 
 - **Start a story:** draft `cast.md` with `story.md`, and confirm the main entries with the user.
 - **Plan:** for each choice point in the chapter, name whose priority decides it. If the plan needs a character to act against their order with no cause, change the plan or give the cause.
-- **Timeline:** every choice point gets a line in the "Choices" section of `templates/timeline.md`.
+- **Scene plan:** it says why someone chooses what they choose, when the choice matters.
 - **Writer brief:** paste the entries for the characters in this chapter only. Main characters get goal, top priorities and voice. Side characters get one or two lines.
 - **Checker:** checks every choice against the order and runs the cover-the-name test on a sample of lines.
 - **After the chapter:** record any change in a character's order or voice, with the chapter number. Add new characters who will come back.
