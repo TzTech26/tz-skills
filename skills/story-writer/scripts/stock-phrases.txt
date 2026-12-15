@@ -10,3 +10,4 @@
 \bfeel (it|them|that|the \w+) (in|through) (my|his|her|your|the) (chest|teeth|ribs|bones|ground|boots|feet)
 \b(don'?t|do not|didn'?t) know how to describe\b
 \bit takes about a second\b
+\b(sound|noise)s? with no words?\b

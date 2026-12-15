@@ -27,7 +27,7 @@ For hunts and fight-heavy chapters.
 For first encounters, getting in somewhere unseen, secrets and slow reveals.
 
 - **Pace:** a slow build. Long quiet stretches, then sharp short bursts.
-- **Description:** sensory and specific: sounds, smells, what is almost seen. Enough to put the listener in the place, never a list.
+- **Description:** specific: what is heard, what is almost seen, and whatever else would stand out to this person here. Enough to put the listener in the place, never a list.
 - **Dialogue and humor:** sparse. Humor is dry and rare, and breaks pressure for a moment.
 - **Tension:** withheld facts, quiet clues and doubt. The listener knows a little, guesses more, and is sometimes wrong.
 - **Endings:** a reveal or an open question.

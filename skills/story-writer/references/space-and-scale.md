@@ -25,6 +25,7 @@ Before the first chapter that uses a big character, write `References/sizes.md`.
   - It **can't rest on** part of him. That would bury him.
   - **Covering** a person with a body part is a different act with a different meaning. Write down what it means for this character.
   - Choose the act that matches what the character means in that moment. Never pick it just because it fits.
+- **How it carries itself:** where the head, arms and tail sit when it stands, moves and lies down, and what touches the ground. A body part used for balance stays up unless the character lowers it for a reason.
 - **Pointing and singling out:** a body part can single out only a target about its own size or bigger. To pick out anything smaller, the character needs a smaller part, or it can't do it.
 - **Breath and air:** breath leaves at the nostrils and spreads in the direction they point. Someone beside the head, out of that line, feels nothing.
 - **Distance from danger:** a careful person keeps out of a big creature's reach (its head, arms and tail, plus a lunge) unless the scene gives him a reason to be closer. The plan sets positions from what he would do, then fits the picture around them.

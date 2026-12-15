@@ -85,3 +85,12 @@ The rules describe a fault to reduce, not a word to ban. One instance that does 
 39. **A guess stays a guess.** A character says and thinks a suspicion as a suspicion until something on the page confirms it. A smart character notices what does not fit and weighs it. He can still be wrong.
 40. **Callbacks are earned.** An earlier line or image comes back only when it changes something now: a choice, a feeling, a turn. Framed so the listener knows who said it and when (see `pov.md` section 8). A callback added only because the plan listed it as a payoff is padding.
     - Why: a remembered pair of lines was dropped into an action beat with no frame, and it broke the flow.
+
+## Senses, wording and violence
+
+41. **Sensory detail earns its place.** Smell, temperature and weather belong where they tell the listener something, change what someone does, or are what a person would really notice there. Once a condition is set, it fades into the background until it matters again, and people who are ready for it get on with things. Most people pay little attention to most smells.
+    - Why: a condition that mattered in one chapter was mentioned through the whole book, and smell became filler.
+42. **Vary how movement is told.** When the same word or the same shape of sentence keeps carrying the same kind of movement, tell it another way. Sometimes that is a different word, and often it is a differently built sentence. No word is banned.
+    - Why: one word for how a creature sped up came back every time it moved.
+43. **Violence is clear at every level.** The level in `story.md` sets how much detail there is. When violence is on the page, the listener knows who did what, to whom, and what it did to them. Skipping from the attack to the silence after it is a gap, not restraint. At the graphic level, stay on the moment and describe the damage. A vague sound is never a stand-in for what happened (rule 14).
+    - Why: a whole book of deaths was told as a movement and then someone being gone.

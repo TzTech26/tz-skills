@@ -18,6 +18,9 @@ Updated: [date], after chapter [N]
 ## How hurtable the hero is (set at kickoff, only for this story)
 [near-invincible / tough but can be badly hurt / can come close to death. Dies: no, unless stated.]
 
+## Violence level (set at kickoff, only for this story)
+[limited / graphic / none, with anything the user added.]
+
 ## Tension sources for this story
 [Which of: people he cares about / the secret / problems power can't fix / companions' wants, and how.]
 

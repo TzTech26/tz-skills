@@ -55,6 +55,8 @@ How it should sound:
 - Set-ups stay quiet: a detail the listener notices, never a line that says what will happen.
 - In talk, change the rhythm as it goes. Not every question gets a neat answer.
 - In fights, everyone keeps moving at the same time.
+- Violence level: [the level from story.md and what it means, in one line]. When someone is hurt or killed on the page, the listener knows what was done and what it did to them.
+- Smell, temperature and weather come in when they matter to the moment, then fade.
 - Each sentence and each striking image appears once. Find the specific sound, feel or sight of this moment rather than a phrase you have used before.
 - Chosen numbers (distances, counts, times) fit the situation. Estimates are round.
 - Plain text, numbers in words, no symbols. Use commas and periods instead of dashes, semicolons, colons, parentheses or ellipses.
@@ -64,7 +66,7 @@ What matters most in this part:
 - [The payoff that must land on the page.]
 - [How this part ends.]
 
-Characters do only what the story files and timelines say they do. Don't give anyone a new habit, catchphrase or running bit. If something isn't specified, keep it plain and natural for that character in that moment.
+Characters do only what the story files and timelines say they do. Don't give anyone a new habit, catchphrase or running bit. If something isn't specified, keep it plain and natural for that character in that moment. People can do small things for no reason, misjudge each other and change their minds.
 
 When you finish:
 - Run `powershell -NoProfile -ExecutionPolicy Bypass -File "<skill folder>\scripts\check.ps1" -Chapter "<your file>" -Previous "<story folder>"` and fix every format hit.

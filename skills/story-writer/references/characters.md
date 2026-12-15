@@ -48,6 +48,16 @@ Each entry has:
 5. **Orders can change, slowly.** A change in what someone puts first is "a change in someone", which counts as progress (`craft.md`). It happens on the page, for a reason, and usually across more than one chapter. Record it in `cast.md` with the chapter number.
 6. **Never write the list into the prose.** The narrator does not say what a character values most or why they chose. Show the choice and its cost. A character may say what they want when that person would really say it out loud.
 
+### Room to be human
+
+Priorities settle the choices that matter. They are not behind everything a person does.
+
+- People do plenty of things for no particular reason. The story does not owe the listener an explanation for each one, and a reason does not need to be invented.
+- People form opinions fast, from very little, and are often wrong. An early remark or first impression is what someone thought at that moment. It does not fix who they are or what they will think later.
+- People hesitate, go back and forth, and change their minds. Sometimes there is a clear cause, and sometimes they just see it differently after a while.
+
+This is freedom for the writer, not something each scene has to include.
+
 ## Voice
 
 Each entry has as many of these as are known. Leave a line blank rather than invent it.

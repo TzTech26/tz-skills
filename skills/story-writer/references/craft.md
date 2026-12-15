@@ -50,6 +50,12 @@ When a story couldn't hurt the hero, the old writers reached for elaborate contr
 - Rare people and rare means arrive only with a chain and after a delay. See `rarity.md`.
 - **Lucky breaks add up.** Small chance events that help the hero are fine one or two at a time. A run of them in one chapter reads as the writer's hand. Past two, make something else go wrong or cost him. The timeline lists every break, so the count is visible before writing.
 
+### Think it through the way the characters would
+
+- **Abilities come first.** Before a scene traps, slows or worries someone, consider what they could already do about it. If an ability they have solves the problem, let them use it, or build a different problem.
+- **Worries are the size of the real risk.** A consequence only carries tension if it can really happen. A secret is at risk when someone who learns it could walk away with it. A smart character sees when it isn't, and stops worrying about it.
+- **Evidence has a history.** Anything found in a place says something about who was there, how recently and why. Work that history out, then check that it agrees with the timeline and with what sensible people there would have done.
+
 ## Threads: what keeps a story moving
 
 A thread is any open question: a mystery, a villain group, a relationship, a want, or a promise.

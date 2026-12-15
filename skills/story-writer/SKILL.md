@@ -53,6 +53,7 @@ Steps 1 and 9 happen once per story or per piece of feedback. Steps 2 to 8 run f
 - Pick the writing style from `references/writing-styles.md` and tell the user which one and why. A new style needs the user's OK first.
 - Set the POV contract from `references/pov.md` and record it in `story.md`.
 - Set each major power's and creature's strengths at full level (kickoff question 6), and what is fantastic versus real-world (question 7). Research grounds the real-world parts only; it never trims what the user made fantastic.
+- Set the violence level before any planning or writing (kickoff question 15), and record it in `story.md`.
 - Fill `References/story.md`. Keep its "Live rules" section under one page.
 - Draft `References/cast.md` (each character's goal, ranked priorities and voice; see `references/characters.md`). Show the main characters' entries to the user and ask for corrections in one batch.
 - Draft `References/means.md` (the baseline for ordinary people and places, the notable people and means with their tier, and response times; see `references/rarity.md`).

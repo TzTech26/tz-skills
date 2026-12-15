@@ -30,3 +30,9 @@ Ask these in one or two batches (AskUserQuestion takes at most four at a time). 
 12. **Main cast.** Draft each main character's goal, ranked priorities and voice in `References/cast.md` (see `characters.md`). Show the drafts in one short batch and ask for corrections line by line. Ask only about what you could not draft from the premise and the world source.
 13. **Folder name.** Use a temporary name until the story finds its shape, then propose a real one of one to five words.
 14. **Writing style.** Don't ask. Pick the style from `writing-styles.md` that fits the premise, and tell the user which one and why in one or two sentences, together with the kickoff questions. If none fits, draft a new style and ask the user to approve it.
+15. **Violence level.** Always ask this before anything is planned or written. One simple question:
+    - A. Limited: the listener knows what was done and what it did, without gore.
+    - B. Graphic: no filter. Wounds, blood and what is left behind are described.
+    - C. None: violence happens off the page, and the story says plainly that it happened.
+
+    The level sets how much detail there is. It never makes an event unclear.

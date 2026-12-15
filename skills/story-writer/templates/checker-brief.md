@@ -36,17 +36,19 @@ You are the checker for chapter [N] of [story]. Do not edit any file. Report pro
      - a place that differs from how it was set up before
      - anyone jumping position or covering a distance too fast
      - a body part singling out a target smaller than itself, or breath felt outside the line the nostrils point
+     - a body part held or dragged in a way that doesn't fit how sizes.md says the body carries itself
      - a careful character who stays inside a danger's reach with no reason
      - a character that cannot speak described with words for human speech, or making a sound not listed for it
-   - **Choices:** does every character choose by their priorities in cast.md? Flag anyone who acts against their order with no cause or cost, anyone who does only what the plot needs, and enemies or side characters who ignore their own safety for no reason.
+   - **Choices:** does every character choose by their priorities in cast.md? Flag anyone who acts against their order with no cause or cost, anyone who does only what the plot needs, and enemies or side characters who ignore their own safety for no reason. Small acts with no reason, wrong first impressions and changes of mind are normal. Flag the opposite too: people who explain everything they do or never shift.
    - **Voice:** take ten lines from across the chapter, cover the speaker tags, and say who you think speaks each one. Report the lines you could not place, two characters who sound the same, accents written in spelling, and any voice that changed with no cause.
    - **Rarity:** for every person at Skilled or higher and every means at Specialized or rarer, is there a chain? Flag arrivals faster than the response times in means.md, convenient coincidences, unnamed people acting above ordinary, and counts that don't match.
    - **Behind the scenes:** flag narration that states a character's priorities, describes their voice, or explains a tier, count or rarity.
-   - **Plausibility:** plans or traps that couldn't be explained in two sentences, or gear that doesn't fit its owner. List every lucky break; flag more than two when nothing else goes wrong.
+   - **Plausibility:** plans or traps that couldn't be explained in two sentences, or gear that doesn't fit its owner. List every lucky break; flag more than two when nothing else goes wrong. Also flag a problem the character's own abilities would solve, a worry about something that cannot really happen, and evidence whose history does not fit the timeline.
    - **Clues and conclusions:** narration that states or repeats a conclusion the listener can draw, and any set-up that says what will happen (style.md rules 37 to 39).
    - **Writing style:** does the chapter fit its style from story.md or the chapter plan? Report patterns, not single lines.
    - **Words:** list words a listener might have to look up, and any object named only by a trade term or a planner label, with a plain word that would fit.
    - **Tension:** what could go wrong, and does anything go wrong or cost something? Does the hero's toughness match story.md? Flag both quiet weakening and sudden untouchability.
+   - **Violence:** does it match the level in story.md? For each person hurt or killed on the page, can the listener tell what was done and what it did? (style.md rule 43)
    - **Payoffs:** is anything built up and due here missing, skipped, or seen from a distance? Is any payoff only a repeated line?
    - **Threads:** does the chapter make real progress on an open thread? Is a thread past its normal span without new moves?
    - **Style:** check every rule in style.md by its number. Report patterns, not single harmless uses.
