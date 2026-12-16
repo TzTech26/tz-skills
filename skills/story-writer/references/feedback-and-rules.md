@@ -7,6 +7,7 @@ Models give whatever sits in their context more weight than it deserves, and tha
 - A praised moment came back again and again.
 - A one-off request became a standing rule.
 - A complaint became a total ban.
+- A correction swung a thing from one end of the scale to the other, so it had to be corrected again.
 - A rule written for the writer turned up word for word in the narration and needed about 500 edits to remove.
 - Rule files grew to 300 lines and 75 KB. The writing turned into box-checking: research shows instruction-following falls as rule lists grow, and naming a banned phrase can make it more likely to appear.
 
@@ -32,7 +33,7 @@ Defaults when the user doesn't say:
 |---|---|
 | Praise | Goes to the ledger as "do not repeat this exact beat." Write down *why* it worked, so the quality can be reached again with something new. Never add it to the writer's brief as "do more of this." |
 | Request (the user wants something to happen) | Once, maybe twice, in this story only. Ask if it might be meant as ongoing. |
-| Complaint (the user wants less of something) | Reduce it. It is not a ban. Write the purpose of the reduction. |
+| Complaint or correction (the user wants less or more of something) | Move it partway, toward where they pointed. It is not a ban, and it is not a request for the opposite. Write the purpose of the change, and where on the scale it should end up. See rule 3 in `SKILL.md`. |
 | Explicit rule (the user says always or never) | Goes to live rules with its reason. |
 | World fact | Goes to `story.md` or the character notes, tagged `[user]`. |
 

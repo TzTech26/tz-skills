@@ -34,7 +34,13 @@ The old pipeline's worst failures came from reading feedback too literally or to
 
 1. **A request is a one-off unless the user says otherwise.** A wish for a character to do something means once, maybe twice. It does not mean every chapter.
 2. **Praise is never a reason to repeat.** Praise means that moment worked. The thing praised goes on the checker's do-not-repeat list. Learn why it worked and aim for that again with something new.
-3. **A complaint is not a ban.** Too much of something means less of it, not none. Don't turn a correction into its opposite extreme.
+3. **A correction is a point on a scale, not a switch.** The user says something is too strong or too weak. That tells you which way to move it. It does not tell you to go to the far end. Land between where it was and the opposite.
+   - Before the fix, say to yourself where the thing is now, what the opposite extreme would be, and what the middle looks like on the page.
+   - Change as few places as will do it. A trait that was missing needs to show in one or two spots that matter, and the rest of the scenes stay as they were.
+   - After the fix, read every place it shows up, all together. If it now comes up at every chance, or is gone completely, it went too far.
+   - Go all the way only when the user says so in plain words, such as always, never, none or completely.
+   - A complaint is not a ban. Too much of something means less of it, not none.
+   - Why: a trait that was missing came back in nearly every exchange after one comment, and the user had to correct the correction.
 4. **No invented habits.** A trait, tic, catchphrase, preference or running bit that the user didn't give is invented. It may appear once if the moment calls for it. It may never become a recurring habit unless the user confirms it.
    - Tag every trait in the character notes as `[user]` or `[invented]`.
    - A broad approval of a character confirms the entry, not each repeated act in it (see `references/characters.md`).

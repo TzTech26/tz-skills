@@ -109,3 +109,5 @@ The rules describe a fault to reduce, not a word to ban. One instance that does 
     - Why: both leads kept doing the same small thing, and the narrator started to read as his friend.
 49. **Physical action is easy to follow.** The listener can say who did what to whom and how each one ended up. If it takes several corrections to keep everyone in place, the action is too complicated. Make it simpler before describing it better.
     - Why: a short struggle became so tangled that the listener lost track of it.
+50. **Real effects keep their real size.** What an ordinary force does to a body or an object, such as a hit, a fall, water, cold, sound or smell, is no bigger and no smaller than in life. Check what really happens before you write it, and look it up when unsure. Only the things the story makes fantastic go past that, and only as far as their notes say.
+    - Why: ordinary effects were blown up for drama, and the user stopped believing the scene.
