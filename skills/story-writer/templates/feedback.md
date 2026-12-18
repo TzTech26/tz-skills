@@ -1,6 +1,6 @@
 # Feedback log: [Story]
 
-Every piece of the user's feedback, newest first. The format and defaults are in the skill's references/feedback-and-rules.md. The writer never reads this file; the manager turns it into live rules, ledger entries or character notes.
+Every piece of the user's feedback, newest first. The format and defaults are in the skill's references/feedback.md. The writer never reads this file; the manager turns it into live rules, ledger entries or character notes.
 
 ## [date], after chapter [N]
 Said:

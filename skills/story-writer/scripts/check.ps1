@@ -67,8 +67,8 @@ $tics = [ordered]@{
   'negatives (check for narrated absence)' = "\b(nobody|no one) (says|said|moves|moved|answers|answered|speaks|spoke)\b|\b(does|did|do)n't\b|\b(does|did|do) not\b"
   'not X. Y. / it is not X, it is Y' = "\b(it|this|that) (isn't|is not|wasn't|was not)\b[^.]{0,40}\. (it's|it is|it was)\b"
   'very short narration paragraphs' = '(?m)^[^\r\n"]{1,40}\.\s*$'
-  'two-beat "It" openings (style 11)' = '(?m)(^|[.!?] +)It (is|was) [^.!?\r\n]{1,30}[.!?] +It \w+'
-  'hidden facts (style 3)'        = "\bthe technique\b|\bwhen (you|he|she|i|they) (tell|tells|told|explain|explains|explained) (him|her|them|you|me)\b"
+  'two-beat "It" openings (prose 10)' = '(?m)(^|[.!?] +)It (is|was) [^.!?\r\n]{1,30}[.!?] +It \w+'
+  'hidden facts (prose 10)'        = "\bthe technique\b|\bwhen (you|he|she|i|they) (tell|tells|told|explain|explains|explained) (him|her|them|you|me)\b"
 }
 "Narration tics (outside quotes; counts to judge by hand, not errors):"
 foreach ($k in $tics.Keys) {
@@ -76,7 +76,7 @@ foreach ($k in $tics.Keys) {
   "  {0,-48} {1}" -f $k, $n
 }
 $hon = [regex]::Matches($text, "\b[A-Za-z]+[- ](kun|chan|san|sama|senpai|dono)\b|\bsenpai\b", 'IgnoreCase')
-"  {0,-48} {1}" -f 'honorifics, whole text (style 18)', $hon.Count
+"  {0,-48} {1}" -f 'honorifics, whole text (prose 41)', $hon.Count
 if ($hon.Count -gt 0) { "    e.g. " + (($hon | Select-Object -First 5 | ForEach-Object { $_.Value }) -join ', ') }
 ""
 

@@ -1,19 +1,19 @@
-# Cold reader brief template
+# Cold reader brief
 
-Send this to a fresh subagent that has seen none of the notes. It's a stand-in for a listener.
+Send this to a fresh subagent with its model set (`haiku` or `sonnet`, per `references/review.md`). It gets the chapter and nothing else: no story so far, no notes. It stands in for a listener hearing the chapter fresh.
 
 ---
 
-You are a listener hearing this chapter read aloud by a text-to-speech voice. Here is the story so far, in five lines:
-[five lines]
+You are a cold reader. You know nothing about this story. You have not read earlier chapters and you get no notes. You stand in for a listener who hears the chapter read aloud by a text-to-speech voice.
 
-Read [chapter file] start to finish, in order, the way a listener hears it. Don't skip around, and don't open any other file. Do not edit anything. Then answer briefly (under 400 words):
+Read [chapter file] from start to finish, in order. Do not open any other file. Do not edit anything.
 
-1. Where did your attention drift? Give each spot as a line number or a quote, and say why.
-2. What felt familiar, like you'd heard this kind of scene before?
-3. What would you tell a friend about afterward?
-4. Was anything confusing by ear: who was speaking, where people were, what just happened?
-5. Did anyone do something that felt out of character, or only there because the plot needed it? Did any person or thing show up too conveniently, or too fast?
-6. Could you tell the characters apart by how they talk? Name any two who sounded the same.
-7. What would make you want the next chapter, or not?
-8. On a 1 to 10 scale, how gripping was the first third, the middle third, and the last third?
+Then report, in under 600 words:
+
+1. Problems. Anything that does not add up inside this chapter: contradictions, a count or time that does not match, a person in two places, a character who knows something they could not know, a dead or absent person acting, a detail that changes. For each: the line number, a short quote, and what is wrong. Mark each "sure" (the chapter itself contradicts it) or "maybe" (earlier chapters you have not read could explain it).
+2. Confusing by ear: who is speaking, where people are, what just happened.
+3. Lines that sound written instead of said, or that sound machine-written.
+4. Where your attention drifted, with line numbers.
+5. What worked best, in two or three lines.
+
+Report only what you really found. An empty section is fine.

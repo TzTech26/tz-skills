@@ -24,11 +24,11 @@ All of this stays behind the scenes. The prose never states a character's priori
 ## Who sets it
 
 - Draft each entry from what the user said, the world guide and canon. Tag every line `[user]`, `[guide]`, `[canon]` or `[invented]`.
-- Show the main characters' entries to the user before the first chapter that uses them. For an existing story, do it before its next chapter. Ask for corrections in one batch.
+- In semi and guided modes, show the main characters' entries to the user before the first chapter that uses them (for an existing story, before its next chapter) and ask for corrections in one batch. In autonomous mode, mark them "manager's pick, not confirmed".
 - Mark anything the user has not confirmed as "manager's pick, not confirmed".
 - **A broad approval confirms the entry, not each habit in it.** When the user approves an entry as a whole, goals, priorities and voice range count as confirmed. Any line that names an act or a way of speaking the character repeats stays `[invented]` until the user names it.
-  - Why: a behavior the user asked for in one scene was written into a voice entry as a general trait, a blanket approval confirmed it, and the hero then talked to himself through a whole chapter. A behavior asked for in one scene stays in that scene (feedback rule 1 in SKILL.md).
-- **Voice and priorities are not habits.** A habit is a repeated act or phrase. A voice is a range of words and rhythm. Priorities are what a person picks when goals clash. Both must stay consistent, and that is why the main ones need the user's confirmation. The rule against invented habits in `feedback-and-rules.md` still applies inside a voice: no catchphrase, no verbal tic, no repeated line.
+  - Why: a behavior the user asked for in one scene was written into a voice entry as a general trait, a blanket approval confirmed it, and the hero then talked to himself through a whole chapter. A behavior asked for in one scene stays in that scene (rule 5 of "Read everything at its real size" in SKILL.md).
+- **Voice and priorities are not habits.** A habit is a repeated act or phrase. A voice is a range of words and rhythm. Priorities are what a person picks when goals clash. Both must stay consistent, and that is why the main ones need the user's confirmation. The rule against invented habits in `SKILL.md` still applies inside a voice: no catchphrase, no verbal tic, no repeated line.
 
 ## Goal and priorities
 
@@ -77,7 +77,7 @@ Each entry has as many of these as are known. Leave a line blank rather than inv
 3. **No written-out accents.** Do not use phonetic spelling, dropped letters or apostrophe contractions to show an accent. Text-to-speech reads them badly. Show a dialect lightly, with word choice and grammar only.
 4. **Keep the narrator separate.** In first person, the narration is the POV character's voice. Everyone else speaks only in dialogue, in their own voice. The narration does not drift into another character's words.
 5. **The voice stays.** A voice changes only for a cause the listener saw: injury, grief, rank, age, or a change in the character.
-6. **A light tilt.** Voice tilts the words. It never breaks the ear rules: lines stay short, one question at a time (`style.md` rule 20).
+6. **A light tilt.** Voice tilts the words. It never breaks the ear rules: lines stay short, one question at a time (`prose.md` rule 35).
 7. **Voice lines describe how someone talks, never a repeated act.** A gesture, a check or a count the character does again and again is a habit, even when it comes from a real skill. Write a skill as what the character can do. It shows when it changes a choice, and otherwise the narration just gives the result.
    - Why: a voice line that named an act turned a skill into a tic.
 8. **A character that cannot speak has Sounds, not a Voice.** List only the sounds the user gave or approved, and what each one is for. The narration names them as animal sounds. Words for human speech (voice, scream, yell, say) do not apply to them.
@@ -94,7 +94,7 @@ Each entry has as many of these as are known. Leave a line blank rather than inv
 Rules:
 
 1. **Nobody knows what they never learned.** A smart character notices more and guesses better. He still can't know a fact he never saw, heard or was told, and he can't read anyone's mind or know what they know.
-2. **A guess stays a guess** in his lines and thoughts until the page confirms it (`style.md` rule 39).
+2. **A guess stays a guess** in his lines and thoughts until the page confirms it (`prose.md` rule 33).
 3. **Writer-only facts stay writer-only.** Facts from `means.md` or the timelines that a character does not know shape what happens around him, never what he says or thinks.
 4. **New characters get their lists when they are created.** The manager writes them before the timeline that first uses the character.
 5. **After each chapter,** move what was learned from "suspects" or "does not know" to "knows", with how.

@@ -1,0 +1,19 @@
+# Patterns that make fiction sound machine-written. One per line: label, a tab, then a regex (case ignored).
+# Read by humanize-check.ps1 and the checker. Never given to a writer: naming a tell primes it.
+# A hit is a place to look. One use that does real work is fine. A pattern across the chapter is the problem.
+not X but Y contrast	\bnot (just |only |merely )?[\w' ]{1,30}, but\b
+it wasn't X, it was Y	\b(it|this|that) (wasn't|was not|isn't|is not) [^.!?]{1,40}[.,;] (it|this|that) (was|is)\b
+something like / a kind of	\b(something like|a kind of|some kind of|the kind of \w+ that)\b
+as if / almost as if	\b(almost as if|as if on cue|as though in answer)\b
+could not help but	\b(couldn'?t|could not|can'?t|cannot) help but\b
+breath held / let out	\b(let out a breath|breath (he|she|i|they|you) (didn'?t|did not) know|released a breath|breath caught)\b
+stock faces	\b(jaw (tightened|clenched|set)|eyes narrowed|the ghost of a (smile|grin)|a flicker of|lips (curled|quirked)|smirk(ed|s)?)\b
+stock voices	\b(barely above a whisper|low and dangerous|voice (dripping|laced) with|a hint of)\b
+stock air	\b(hung in the air|the air (thick|heavy|crackled|electric)|the silence (stretched|was deafening|hung)|time (seemed to )?(slowed|stood still))\b
+stock weight	\b(the weight of (it|that|his|her|the)|something shifted|every fiber of|in that moment|for what felt like)\b
+AI vocabulary	\b(delve|tapestry|testament to|palpable|visceral|unspoken|myriad|symphony of|dance of|intricate|resonate[sd]?|amidst|whilst)\b
+a mix of X and Y	\ba (mix|mixture|blend) of \w+ and \w+\b
+somehow / suddenly	\b(somehow|suddenly|all of a sudden)\b
+summing-up closer	(?m)^(and )?(that|this) (was|is) (enough|everything|all (that mattered|it took)?|the point)\.?\s*$
+adverb on a tag	"[^"\r\n]*[,.!?]"\s+(\w+ ){1,2}(said|says|asked|asks|replied|replies)\s+\w+ly\b
+emotion named after a line	"[^"\r\n]*"[^.\r\n]{0,40}\b(with|in) a (tone|voice|note) of\b

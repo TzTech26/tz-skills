@@ -1,6 +1,6 @@
 # Writing styles
 
-A writing style sets how a story sounds: its pace, how much it describes, how much talk and humor it carries, and where its tension comes from. The other rules (`style.md`, `audio.md`) apply in every style. A style only tilts the mix.
+A writing style sets how a story sounds: its pace, how much it describes, how much talk and humor it carries, and where its tension comes from. The other rules (`prose.md`, `audio.md`) apply in every style. A style only tilts the mix.
 
 ## How the pipeline uses this
 

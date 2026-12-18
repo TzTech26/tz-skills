@@ -5,7 +5,7 @@ The user listens to the stories rather than reading them. Listeners can't glance
 ## Sentences
 
 - One main idea per sentence. Vary the length, but avoid long sentences with stacked clauses.
-- Never hang a plot fact on one quick clause. Give an important fact its own sentence. If the listener needs it again later, bring back the fact, never a conclusion drawn from it. Clear facts are the point; spelling out what they mean is not (see `style.md`, rule 37).
+- Never hang a plot fact on one quick clause. Give an important fact its own sentence. If the listener needs it again later, bring back the fact, never a conclusion drawn from it. Clear facts are the point; spelling out what they mean is not (see `prose.md`, rule 32).
 - Prefer the common word most listeners know. A less common word is fine when no common word fits, with enough around it to understand it. A listener can't stop to look a word up. This is a light preference, not a ban.
 - Repetition annoys sooner in audio than on the page. Repeated words, images and beats stand out even more.
 - Avoid words spelled the same but said differently when the voice might guess wrong: read, lead, tear, live, minute, wind, close, present.
@@ -42,7 +42,7 @@ The user listens to the stories rather than reading them. Listeners can't glance
 
 - Set two or three fixed landmarks once and keep using them.
 - Name the actor at the start of each action sentence.
-- Everyone on the field keeps acting at the same time (see `style.md`, rule 27). The narration follows two or three fighters at a time so the ear can keep up, then cuts to the others with time and place words. Vary those words; one stock connector became a tic before. The fighters the narration is not following are still moving. They never wait their turn.
+- Everyone on the field keeps acting at the same time (see `prose.md`, rule 42). The narration follows two or three fighters at a time so the ear can keep up, then cuts to the others with time and place words. Vary those words; one stock connector became a tic before. The fighters the narration is not following are still moving. They never wait their turn.
 - Use short, quick sentences at the peak, then one beat of quiet after it.
 - Every move says from where to where, and roughly how far. Distances are in feet, yards or miles.
 

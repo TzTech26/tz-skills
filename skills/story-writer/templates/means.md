@@ -1,6 +1,6 @@
 # Means: [Story]
 
-Behind the scenes only. The prose never states tiers, counts or wait times. The writer gets only the plain facts for its chapter. Rules: `<skill folder>\references\rarity.md`.
+Behind the scenes only. The prose never states tiers, counts or wait times. The writer gets only the plain facts for its chapter. Rules: `<skill folder>\references\world.md`.
 
 Tag every line [user], [guide], [canon] or [invented]. If a scene depends on a fact nobody has given, ask the user.
 

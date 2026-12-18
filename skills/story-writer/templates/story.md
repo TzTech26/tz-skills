@@ -2,6 +2,13 @@
 
 Updated: [date], after chapter [N]
 
+## Settings (used by `continue` unless a command overrides them)
+- Mode: [autonomous / semi / guided]
+- Quality: [speed / basic / quality]
+- Team: [manager / solo]
+- Book: [serial / short], chapters planned: [N, or "open"]
+- Decisions log: References\decisions.jsonl
+
 ## Premise
 [Two or three sentences.]
 

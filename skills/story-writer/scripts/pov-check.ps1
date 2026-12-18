@@ -2,7 +2,7 @@
 # Usage:
 #   powershell -NoProfile -ExecutionPolicy Bypass -File pov-check.ps1 -Chapter "<chapter.txt>" -Pov first|second|third
 #       [-Tense present|past] [-PovCharacter "<name>"] [-Previous "<story folder or chapter files>"]
-# Every number is a count to judge by hand, never an error by itself. Rules: references/pov.md and references/style.md.
+# Every number is a count to judge by hand, never an error by itself. Rules: references/prose.md.
 param(
   [Parameter(Mandatory=$true)][string]$Chapter,
   [Parameter(Mandatory=$true)][ValidateSet('first','second','third')][string]$Pov,
@@ -42,7 +42,7 @@ $kc = @{}; foreach ($k in $kinds) { if ($kc.ContainsKey($k)) { $kc[$k]++ } else 
 $speechTotal = 0; foreach ($k in 'S','Q','M','T') { if ($kc.ContainsKey($k)) { $speechTotal += $kc[$k] } }
 if ($speechTotal -gt 0) {
   $selfShare = [math]::Round(100 * $kc['T'] / $speechTotal)
-  "  self-talk share of spoken paragraphs: $selfShare percent" + $(if ($selfShare -gt 20) { "  <- high; move reasoning into narration, cut it, or let another character prompt it (pov.md)" } else { "" })
+  "  self-talk share of spoken paragraphs: $selfShare percent" + $(if ($selfShare -gt 20) { "  <- high; move reasoning into narration, cut it, or let another character prompt it (prose.md rule 2)" } else { "" })
 }
 
 $shapeCounts = @{}
@@ -67,7 +67,7 @@ if ($runs.Count -gt 0) {
   $start = $runs[0]; $end = $runs[0]; $out = @()
   foreach ($r in $runs) { if ($r -le $end + 1) { $end = $r } else { $out += "paragraphs $($start+1) to $($end+12)"; $start = $r; $end = $r } }
   $out += "paragraphs $($start+1) to $($end+12)"
-  "Question runs (5+ questions in 12 paragraphs; check the pacing rules in pov.md): " + ($out -join '; ')
+  "Question runs (5+ questions in 12 paragraphs; check prose.md rule 36): " + ($out -join '; ')
 } else { "Question runs: none" }
 ""
 
@@ -155,7 +155,7 @@ foreach ($m in [regex]::Matches($text.ToLower(), "\b(twenty|thirty|forty|fifty|s
   if ($nonRound.ContainsKey($v)) { $nonRound[$v]++ } else { $nonRound[$v] = 1 }
 }
 foreach ($m in [regex]::Matches($text, "\b\d+\b")) { $v = [int]$m.Value; if ($v -gt 20 -and $v % 5 -ne 0 -and $v -lt 100) { if ($nonRound.ContainsKey($v)) { $nonRound[$v]++ } else { $nonRound[$v] = 1 } } }
-"Non-round two-digit numbers (chosen numbers should vary and fit the situation; see style.md):"
+"Non-round two-digit numbers (chosen numbers should vary and fit the situation; see prose.md rule 18):"
 if ($nonRound.Count) { $nonRound.GetEnumerator() | Sort-Object Value -Descending | ForEach-Object { "  {0} x{1}" -f $_.Key, $_.Value } } else { "  none" }
 if ($Previous.Count -gt 0) {
   $skip = '\\(References|drafting|Scrapped|backup|Old drafts|research_notes|reports)\\'

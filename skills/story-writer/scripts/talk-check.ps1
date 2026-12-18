@@ -1,4 +1,4 @@
-# Lists places in a chapter that often sound unnatural, with line numbers. Rules: references/style.md, 44 to 48.
+# Lists places in a chapter that often sound unnatural, with line numbers. Rules: references/prose.md, 21 and 26 to 28.
 # Usage: powershell -NoProfile -ExecutionPolicy Bypass -File talk-check.ps1 -Chapter "<file>" [-Names "<name>,<name>"] [-Narrator "<name>"]
 # Every hit is a place to look, not an error, and it misses some. It cannot hear whether a line sounds natural.
 # Someone has to read for that. Leave -Narrator out for a third-person story.
