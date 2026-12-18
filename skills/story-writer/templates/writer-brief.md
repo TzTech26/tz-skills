@@ -28,7 +28,7 @@ Put these in your own words, and only the ones this part needs.
 - Everyone uses what they have. Strong people are strong, and sharp people notice.
 - It is heard, not read: one idea to a sentence, a clear speaker, common words, numbers spelled out, commas and periods in place of other marks.
 - When someone is hurt, the listener knows what happened, at the story's violence level.
-- The notes are direction. The story never says them.
+- The notes are direction. The story never says them. Who people are and how they feel shows in what they do and say, never in a label.
 
 ## When the writer is done
 

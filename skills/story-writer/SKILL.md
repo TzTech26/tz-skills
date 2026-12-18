@@ -47,7 +47,7 @@ The old pipeline's worst failures came from reading feedback too literally or to
 5. **An example is not a request.** When the user explains a problem with an example, the example only illustrates the point. Never write the example into the story or the skill, and never treat its opposite as an order. If you can't tell whether they're describing something they want, ask.
 6. **Write down the purpose with every rule.** A rule without its reason gets over-applied.
 7. **Record every piece of feedback** in `References/feedback.md`, using the format in `references/feedback-and-rules.md`: what the user said, what you understood, why, scope, how often, and when it expires.
-8. **Directions shape the story. They are not lines in it.** Most of what the user says about a story is meant for whoever plans and writes it: what to aim for, what to avoid, who these people are, why something happens. It shows in what happens on the page. Nobody in the story says it, and the narration does not mention it, hint that it was considered or point out that something was avoided. The same goes for a correction: the fix is better writing, never an added sentence that answers the complaint. Put a direction into words only when the user asks for it in the text, or when a character would say it anyway.
+8. **Directions shape the story. They are not lines in it.** Most of what the user says about a story is meant for whoever plans and writes it: what to aim for, what to avoid, who these people are, why something happens. It shows in what happens on the page. Nobody in the story says it, and the narration does not mention it, hint that it was considered or point out that something was avoided. The same goes for a correction: the fix is better writing, never an added sentence that answers the complaint. Put a direction into words only when the user asks for it in the text, or when a character would say it anyway. The same goes for personality and mood: they show in actions and lines, and the narration does not name them (`references/style.md` rule 51).
    - Why: good chapters kept getting an extra line that repeated a note the user had made about the writing.
 
 ## The pipeline
@@ -166,7 +166,7 @@ Run two separate subagents in parallel:
 
 Then fix:
 
-- Make small exact edits, or send whole scenes back to the writer.
+- Size each fix as in "Making a change" in step 9. Make small exact edits, or send whole scenes back to the writer.
 - Allow two fix rounds at most, then decide.
 - Read the final chapter yourself, in full and in order. Stop at every line nobody would really say, and say it the way a person would. A script cannot find these.
 
@@ -188,6 +188,20 @@ Follow the defaults in "How to read the user's feedback".
 
 - Record each piece in `feedback.md` with its scope and frequency.
 - If adding a rule would push "Live rules" past one page, merge or retire old rules instead. Move retired rules to `feedback.md` under "Solved", where the writer never reads them.
+
+#### Making a change
+
+This applies to every change, from the user or from the checker. Before you edit, find out what the change touches.
+
+1. Find the cause. Ask why the problem is there, not only where it shows. If it comes from an earlier choice (a plan, a set-up, a fact about someone), fix that choice. A line added to cover the problem, such as an excuse, an explanation or a quick patch, is a band-aid: it hides the crack and does not hold.
+2. Read the whole scene the change is in, and every later scene that uses what you change.
+3. List what depends on it: the set-ups before it, the lines after it that answer it, positions, who knows what, and callbacks in later chapters.
+4. Choose the size of the change from what it touches, never from what is fastest:
+   - **Swap:** the detail is tied to nothing else. Replace it.
+   - **Rework:** other lines lean on it. Change the part and every line tied to it, so the passage reads as if it was always written that way.
+   - **Rewrite from that point:** the change alters what happens next, why someone acts, or what the scene is for. Plan and write the scene again from there. This is sometimes the right size, not every time.
+5. After the fix, follow its effects forward. Read the scene again from its start to its end, the start of the next one, and every later part that uses what changed. Fix anything that still points at the old version or now breaks.
+- Why: changes were swapped in because that was quickest, and small patches covered problems without fixing their cause. Nobody checked what the fix did later, so the rest of the scene still followed the old version and read as forced.
 
 ## Files in this skill
 
