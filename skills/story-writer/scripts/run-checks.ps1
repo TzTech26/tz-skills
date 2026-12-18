@@ -1,8 +1,9 @@
-# Runs every mechanical check on a chapter in one go: check.ps1, pov-check.ps1, talk-check.ps1 and humanize-check.ps1.
+# Runs every mechanical check on a chapter in one go: check.ps1, pov-check.ps1, talk-check.ps1, humanize-check.ps1 and notes-echo.ps1.
 # Usage:
 #   powershell -NoProfile -ExecutionPolicy Bypass -File run-checks.ps1 -Chapter "<chapter.txt>" -Pov first|second|third
 #       [-Tense present|past] [-Previous "<story folder>"] [-Stories "<stories folder>"] [-Names "<name>,<name>"]
-#       [-Narrator "<name>"] [-Book serial|short] [-Quick]
+#       [-Narrator "<name>"] [-Book serial|short] [-Notes "<story>\References"] [-Quick]
+# -Notes defaults to the References folder inside -Previous, when there is one.
 # -Quick runs only the format and length part of check.ps1 (the speed setting).
 # Every count is a note to judge by ear. Format hits (symbols, digits, markdown) are the only automatic fixes.
 param(
@@ -14,6 +15,7 @@ param(
   [string]$Names = "",
   [string]$Narrator = "",
   [ValidateSet("serial","short")][string]$Book = "serial",
+  [string]$Notes = "",
   [switch]$Quick
 )
 $d = $PSScriptRoot
@@ -40,3 +42,6 @@ if ($Narrator -and $Pov -eq "first") { $a += @("-Narrator", $Narrator) }
 
 ""
 & $ps @common "$d\humanize-check.ps1" -Chapter $Chapter
+
+if (-not $Notes -and $Previous -and (Test-Path (Join-Path $Previous "References"))) { $Notes = Join-Path $Previous "References" }
+if ($Notes) { ""; & $ps @common "$d\notes-echo.ps1" -Chapter $Chapter -Notes $Notes }

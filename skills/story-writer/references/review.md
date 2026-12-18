@@ -14,6 +14,16 @@
 
 Format hits from the scripts (symbols, digits, markdown) are always fixed at once, at every setting. Everything else follows the table.
 
+### Review without subagents
+
+When no subagent can run, nothing can read the chapter cold, so get as close as possible:
+
+1. Run the scripts as usual. They need no subagent.
+2. Finish everything else first, then reread the chapter as a separate pass, in order, with the notes closed. Use the cold reader brief's questions, and answer from the text alone: if a fact is not on the page, treat it as unknown.
+3. Then do the checker's pass with the notes open, using `templates/checker-brief.md`.
+4. Verify and handle the findings as the quality setting says. At quality, the second round is another pass of steps 2 and 3.
+5. In the report, say the review was done in the same conversation that wrote the chapter, so it may miss what a fresh reader would catch.
+
 - Why two cold readers in quality: in a test with seven planted errors, Haiku and Sonnet each caught six, and each missed a different one. Together they caught all seven. Sonnet was also faster.
 
 ## Cold readers

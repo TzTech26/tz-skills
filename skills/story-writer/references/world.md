@@ -2,7 +2,7 @@
 
 This file merges the old space-and-scale and rarity rules. Both fix the same kind of fault: the world bends to whatever the plot needs at that moment. Giants fit through doors, places change between chapters, people jump position, and the best person and the rarest gear are always next door.
 
-The fix is facts written down once, in the story's `References/` files, and checked every time. All of it stays behind the scenes. The prose never explains a size table, a tier, a count or a wait time. It shows them through what people can reach, what they have, what they wait for and what they do while they wait.
+The fix is facts written down once, in the story's `References/` files, and checked every time. All of it stays behind the scenes. Being written down does not make a fact worth mentioning: a fact reaches the page only when the POV character would notice it, and a reason only when someone present knows it (`prose.md` rule 24). The prose never explains a size table, a tier, a count or a wait time. It shows them through what people can reach, what they have, what they wait for and what they do while they wait.
 
 Tag every fact `[user]`, `[guide]`, `[canon]` or `[invented]`. If a scene depends on a fact nobody has given: in semi-autonomous and guided modes, ask; in autonomous mode, pick the plain, ordinary answer and log it as a manager's pick.
 

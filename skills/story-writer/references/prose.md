@@ -54,8 +54,12 @@ A rule names a fault to reduce, not a word to ban. One use that does real work i
     - Why: ordinary effects were blown up for drama, and the user stopped believing the scene.
 23. **Let actions show who people are.** Personality, mood and how people feel about each other come through what they do and say. Do not label a tone or trait unless someone in the story would say it, or the words alone would be heard wrong (a lie, a joke a flat voice reads straight). The notes about a character shape the lines and are never one of them.
     - Why: the prose kept stating what the scene already showed, and it read as the writer's notes left on the page.
-24. **Count days from one stated point.**
-25. **Give a leaving character one more beat** when they leave a scene.
+24. **The notes stay behind the page.** The story's notes hold far more than any scene needs, and being in the notes does not make a detail important.
+    - A fact from the notes appears only when the POV character would notice it at that moment and it matters to what happens.
+    - It gets the attention a person there would give it, which is often a few words or none. Never describe a detail only to show that it exists, and never confirm a detail the user specified just because they specified it.
+    - The reason something was built, chosen or arranged the way it is stays off the page unless a character in the scene knows that reason and would think or say it right then. A narrator who could not know it never explains it.
+    - Why: details from the notes, and the reasons behind them, were narrated to a listener who had no use for them. It read as the writer's notes left on the page.
+25. **Small bookkeeping.** Count days from one stated point. Give a leaving character one more beat when they leave a scene.
 
 ## Sounding like a person
 

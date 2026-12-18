@@ -17,6 +17,9 @@ Each part of a chapter (one scene, or two short scenes) goes to a fresh writer s
 
 Leave out the ledger, the feedback log, `prose.md`, the phrase lists and old chapters. Naming a fault makes it more likely to show up.
 
+**Pass facts, not reasons, and only the facts this part uses.** A writer treats everything in its brief as something to show. So for each world fact, ask whether this part needs it, and leave out the rest. Give a fact as what it is, not why it was made that way. Give the reason only when a character in this part knows it and might think or say it, and then say who. Tell the writer that a fact in the brief is there to keep the scene right, not to be mentioned, and that it comes up only when the POV character would notice it.
+- Why: details from the notes, and the reasons behind them, were narrated to a listener who had no use for them.
+
 ## How to write it: in beats, checked as you go
 
 Put this in the brief in your own words:
@@ -44,6 +47,7 @@ Put these in your own words, and only the ones this part needs.
 - It is heard, not read: one idea to a sentence, a clear speaker, common words, numbers spelled out, commas and periods in place of other marks.
 - When someone is hurt, the listener knows what happened, at the story's violence level.
 - The notes are direction. The story never says them. Who people are and how they feel shows in what they do and say, never in a label.
+- A detail comes up when the POV character would notice it, and gets the attention they would give it. Nothing is described only because it was in the brief, and nothing is explained that nobody present would think about.
 
 ## When the writer is done
 

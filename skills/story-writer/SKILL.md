@@ -74,6 +74,7 @@ When the skill is called with nothing after it, or with `help`, print this and s
   - **Autonomous:** ask nothing. Answer the kickoff questions yourself, take the recommended option each time, and log it. Ask only when the request itself cannot be understood, including a garbled word that would change the story. Deliver with a short list of the choices you made.
 - **Quality** sets how much checking and fixing happens. The full table is in `references/review.md`. Speed also skips the planner subagent and checks beats at natural breaks.
 - **Team.** Manager is the default because one writer for a whole chapter copies its own recent wording: measured across fourteen stories, chapters got staler from start to end. Fresh writers per part prevent that. Solo trades that for cost and speed. Manager and solo were not tested head to head; that reason is the evidence.
+  - **No subagents available** (no Agent tool, or it fails): run as solo, and do the review yourself as "Review without subagents" in `references/review.md` describes. Tell the user once, at the start, that the run is solo and the review is not cold.
 - Settings from the command override the story's saved settings for that run only. Save them to `story.md` only when the user says so or the story is new.
 
 ## Read everything at its real size
@@ -197,7 +198,7 @@ By quality, as `references/review.md` describes. Every finding is verified befor
 - `templates/`: `story.md`, `cast.md`, `means.md`, `sizes.md`, `places.md`, `powers.md`, `outline.md`, `research.md`, `feedback.md`, `ledger.md`, `timeline.md` (scene plan), `scene-tracker.md`, `writer-brief.md`, `checker-brief.md`, `cold-reader-brief.md`.
 - `scripts/rng.ps1`: the random decision engine. `number`, `pick`, `weighted`, `chance`, `list`, `selftest`. Usage in `references/randomness.md`.
 - `scripts/run-checks.ps1`: runs every check below in one go. `-Quick` for format and length only. Usage at the top of the file.
-- `scripts/check.ps1`: format, length, repeated phrases, freshness. `scripts/pov-check.ps1`: POV, flow and patterns. `scripts/talk-check.ps1`: unnatural spots. `scripts/humanize-check.ps1`: machine-sounding patterns from `scripts/ai-tells.txt`.
+- `scripts/check.ps1`: format, length, repeated phrases, freshness. `scripts/pov-check.ps1`: POV, flow and patterns. `scripts/talk-check.ps1`: unnatural spots. `scripts/humanize-check.ps1`: machine-sounding patterns from `scripts/ai-tells.txt`. `scripts/notes-echo.ps1`: notes leaking onto the page (wording copied from `References\`, and narration that explains why something was built or arranged).
 - `scripts/stock-phrases.txt` and `scripts/ai-tells.txt`: patterns for the checker only. Never give them to a writer. Add to them when the user or a review finds another.
 - `scripts/numbers.ps1`: counts chosen numbers across a folder of stories.
 

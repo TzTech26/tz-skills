@@ -24,6 +24,7 @@ You are the checker for chapter [N] of [story]. Do not edit any file. Report pro
    - **Space, scale and rarity:** contact or fit that breaks `sizes.md`, a place that differs from `places.md`, jumps in position, travel too fast, rare people or means with no chain or arriving faster than the response times, counts that do not match, narration that explains the system.
    - **Rolls:** any roll result the chapter ignores or reverses, and any reroll without a fact-based reason.
    - **Behind the scenes:** narration that states priorities, describes a voice, explains a tier, or reads like one of the user's directions said out loud.
+   - **Notes on the page:** every hit from the notes-echo part of the scripts, plus any detail described only because it is in the notes, any detail given more attention than the POV character would give it, and any reason for how something was built or arranged that no one present knows or would think about right then (`prose.md` 24).
    - **Clues and payoffs:** a stated or repeated conclusion, a loud set-up, a payoff that is due and missing or seen from far away, a payoff that is only a repeated line.
    - **Threads:** real progress on an open thread, and any thread past its span with no new moves.
    - **Sounds like a person:** lines nobody would say that way, and narration that sounds written instead of told (`prose.md` 21, 26 to 28).
